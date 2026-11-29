@@ -1,0 +1,3786 @@
+{
+ "store": "NextDayNeeds Ltd",
+ "drafts": [
+  {
+   "draft": 1,
+   "custom_label": "WIN26-B0FKGYR4TF",
+   "title": "Bearwind Rechargeable Hand Warmers Reusable Pocket 3 Heat Levels FREE NEXT DAY✅",
+   "category_id": "66002",
+   "photos": [
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0FKGYR4TF/01.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0FKGYR4TF/02.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0FKGYR4TF/03.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0FKGYR4TF/04.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0FKGYR4TF/05.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0FKGYR4TF/06.jpg"
+   ],
+   "item_specifics": [
+    {
+     "name": "Type",
+     "required": true,
+     "value": "Hand Warmer",
+     "choose_from": null
+    },
+    {
+     "name": "Brand",
+     "required": false,
+     "value": "Bearwind",
+     "choose_from": null
+    },
+    {
+     "name": "Material",
+     "required": false,
+     "value": "Plastic",
+     "choose_from": null
+    }
+   ],
+   "needs_choice": []
+  },
+  {
+   "draft": 2,
+   "custom_label": "WIN26-B0C9D4KL9D",
+   "title": "DREO Electric Fan Heater 1500W Timer Thermostat Remote Control FREE NEXT DAY✅",
+   "category_id": "20613",
+   "photos": [
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0C9D4KL9D/01.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0C9D4KL9D/02.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0C9D4KL9D/03.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0C9D4KL9D/04.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0C9D4KL9D/05.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0C9D4KL9D/06.jpg"
+   ],
+   "item_specifics": [
+    {
+     "name": "Brand",
+     "required": true,
+     "value": "DREO",
+     "choose_from": null
+    },
+    {
+     "name": "Power",
+     "required": false,
+     "value": "1500 W",
+     "choose_from": null
+    }
+   ],
+   "needs_choice": []
+  },
+  {
+   "draft": 3,
+   "custom_label": "WIN26-B0CJLMP1SH",
+   "title": "BEEWAY Car Ice Scraper Windscreen Wide Blade Frost Remover Winter FREE NEXT DAY✅",
+   "category_id": "179452",
+   "photos": [
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0CJLMP1SH/01.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0CJLMP1SH/02.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0CJLMP1SH/03.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0CJLMP1SH/04.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0CJLMP1SH/05.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0CJLMP1SH/06.jpg"
+   ],
+   "item_specifics": [
+    {
+     "name": "Brand",
+     "required": true,
+     "value": "BEEWAY",
+     "choose_from": null
+    },
+    {
+     "name": "Manufacturer Part Number",
+     "required": true,
+     "value": "ICRSCR#101#2",
+     "choose_from": null
+    },
+    {
+     "name": "Type",
+     "required": false,
+     "value": "Ice Scraper",
+     "choose_from": null
+    }
+   ],
+   "needs_choice": []
+  },
+  {
+   "draft": 4,
+   "custom_label": "WIN26-B01LZO0LAY",
+   "title": "Heatwave Thermalwear Mens Thermal Long Sleeve Top Size L Black FREE NEXT DAY✅",
+   "category_id": "261508",
+   "photos": [
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B01LZO0LAY/01.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B01LZO0LAY/02.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B01LZO0LAY/03.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B01LZO0LAY/04.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B01LZO0LAY/05.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B01LZO0LAY/06.jpg"
+   ],
+   "item_specifics": [
+    {
+     "name": "Type",
+     "required": true,
+     "value": "Base Layer Top",
+     "choose_from": null
+    },
+    {
+     "name": "Brand",
+     "required": true,
+     "value": "Heatwave Thermalwear",
+     "choose_from": null
+    },
+    {
+     "name": "Colour",
+     "required": true,
+     "value": "Black",
+     "choose_from": null
+    },
+    {
+     "name": "Department",
+     "required": true,
+     "value": "Men",
+     "choose_from": null
+    },
+    {
+     "name": "Size",
+     "required": true,
+     "value": "L",
+     "choose_from": null
+    },
+    {
+     "name": "Material",
+     "required": false,
+     "value": "60% cotton, 40% polyester",
+     "choose_from": null
+    }
+   ],
+   "needs_choice": [
+    {
+     "name": "Style",
+     "options": "Boxer Brief, Boxer Shorts, Boyshort, Brief, Camisole, Cheeky, Chest Binder, High-Waisted, Hipster, Long Johns, One Piece, Shaping Top, Tank, Top"
+    }
+   ]
+  },
+  {
+   "draft": 5,
+   "custom_label": "WIN26-B09W9CGD3J",
+   "title": "DREO Electric Heater 2000W Timer Oscillating Thermostat Portable FREE NEXT DAY✅",
+   "category_id": "20613",
+   "photos": [
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B09W9CGD3J/01.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B09W9CGD3J/02.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B09W9CGD3J/03.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B09W9CGD3J/04.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B09W9CGD3J/05.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B09W9CGD3J/06.jpg"
+   ],
+   "item_specifics": [
+    {
+     "name": "Brand",
+     "required": true,
+     "value": "DREO",
+     "choose_from": null
+    },
+    {
+     "name": "Type",
+     "required": false,
+     "value": "Portable Heater",
+     "choose_from": null
+    },
+    {
+     "name": "Material",
+     "required": false,
+     "value": "V0 flame-retardant materials",
+     "choose_from": null
+    },
+    {
+     "name": "Power",
+     "required": false,
+     "value": "2000 W",
+     "choose_from": null
+    },
+    {
+     "name": "Model",
+     "required": false,
+     "value": "DR-HSH003",
+     "choose_from": null
+    }
+   ],
+   "needs_choice": []
+  },
+  {
+   "draft": 6,
+   "custom_label": "WIN26-B0CP5F2FLS",
+   "title": "HAOCEE Hot Water Bottle with Cover Winter FREE NEXT DAY✅",
+   "category_id": "101406",
+   "photos": [
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0CP5F2FLS/01.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0CP5F2FLS/02.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0CP5F2FLS/03.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0CP5F2FLS/04.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0CP5F2FLS/05.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0CP5F2FLS/06.jpg"
+   ],
+   "item_specifics": [
+    {
+     "name": "Type",
+     "required": true,
+     "value": "Hot Water Bottle",
+     "choose_from": null
+    },
+    {
+     "name": "Brand",
+     "required": false,
+     "value": "HAOCEE",
+     "choose_from": null
+    },
+    {
+     "name": "Material",
+     "required": false,
+     "value": "Rubber; faux rabbit fur cover",
+     "choose_from": null
+    }
+   ],
+   "needs_choice": []
+  },
+  {
+   "draft": 7,
+   "custom_label": "WIN26-B07XY7HZW9",
+   "title": "UNIQUEBELLA Mens Thermal Underwear Base Layer Set Size M 3497-ES FREE NEXT DAY✅",
+   "category_id": "261508",
+   "photos": [
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B07XY7HZW9/01.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B07XY7HZW9/02.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B07XY7HZW9/03.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B07XY7HZW9/04.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B07XY7HZW9/05.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B07XY7HZW9/06.jpg"
+   ],
+   "item_specifics": [
+    {
+     "name": "Type",
+     "required": true,
+     "value": "Base Layer Set",
+     "choose_from": null
+    },
+    {
+     "name": "Brand",
+     "required": true,
+     "value": "UNIQUEBELLA",
+     "choose_from": null
+    },
+    {
+     "name": "Colour",
+     "required": true,
+     "value": "Aa-sets Black",
+     "choose_from": null
+    },
+    {
+     "name": "Department",
+     "required": true,
+     "value": "Men",
+     "choose_from": null
+    },
+    {
+     "name": "Size",
+     "required": true,
+     "value": "M",
+     "choose_from": null
+    },
+    {
+     "name": "Material",
+     "required": false,
+     "value": "90% polyester, 10% spandex",
+     "choose_from": null
+    },
+    {
+     "name": "Model",
+     "required": false,
+     "value": "3497-ES",
+     "choose_from": null
+    }
+   ],
+   "needs_choice": [
+    {
+     "name": "Style",
+     "options": "Boxer Brief, Boxer Shorts, Boyshort, Brief, Camisole, Cheeky, Chest Binder, High-Waisted, Hipster, Long Johns, One Piece, Shaping Top, Tank, Top"
+    }
+   ]
+  },
+  {
+   "draft": 8,
+   "custom_label": "WIN26-B0HFMH5Q88",
+   "title": "YOOKESEN Rechargeable Hand Warmers Pocket 3 Heat Levels A405 FREE NEXT DAY✅",
+   "category_id": "159183",
+   "photos": [
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0HFMH5Q88/01.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0HFMH5Q88/02.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0HFMH5Q88/03.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0HFMH5Q88/04.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0HFMH5Q88/05.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0HFMH5Q88/06.jpg"
+   ],
+   "item_specifics": [
+    {
+     "name": "Type",
+     "required": true,
+     "value": "Hand Warmer",
+     "choose_from": null
+    },
+    {
+     "name": "Brand",
+     "required": false,
+     "value": "YOOKESEN",
+     "choose_from": null
+    },
+    {
+     "name": "Model",
+     "required": false,
+     "value": "A405",
+     "choose_from": null
+    }
+   ],
+   "needs_choice": []
+  },
+  {
+   "draft": 9,
+   "custom_label": "WIN26-B01ERA6NF4",
+   "title": "THE HEAT COMPANY Disposable Hand Warmers Air Activated Pocket FREE NEXT DAY✅",
+   "category_id": "159183",
+   "photos": [
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B01ERA6NF4/01.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B01ERA6NF4/02.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B01ERA6NF4/03.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B01ERA6NF4/04.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B01ERA6NF4/05.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B01ERA6NF4/06.jpg"
+   ],
+   "item_specifics": [
+    {
+     "name": "Type",
+     "required": true,
+     "value": "Hand Warmer",
+     "choose_from": null
+    },
+    {
+     "name": "Brand",
+     "required": false,
+     "value": "THE HEAT COMPANY",
+     "choose_from": null
+    },
+    {
+     "name": "Model",
+     "required": false,
+     "value": "12010",
+     "choose_from": null
+    }
+   ],
+   "needs_choice": []
+  },
+  {
+   "draft": 10,
+   "custom_label": "WIN26-B0CLPQD8BR",
+   "title": "CUQOO Electric Fan Heater 2000W Thermostat Portable DYN13031 FREE NEXT DAY✅",
+   "category_id": "20613",
+   "photos": [
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0CLPQD8BR/01.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0CLPQD8BR/02.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0CLPQD8BR/03.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0CLPQD8BR/04.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0CLPQD8BR/05.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0CLPQD8BR/06.jpg"
+   ],
+   "item_specifics": [
+    {
+     "name": "Brand",
+     "required": true,
+     "value": "CUQOO",
+     "choose_from": null
+    },
+    {
+     "name": "Power",
+     "required": false,
+     "value": "2000 W",
+     "choose_from": null
+    },
+    {
+     "name": "Model",
+     "required": false,
+     "value": "DYN13031",
+     "choose_from": null
+    }
+   ],
+   "needs_choice": []
+  },
+  {
+   "draft": 11,
+   "custom_label": "WIN26-B07KKFHYSR",
+   "title": "Sakura Car Ice Scraper Squeegee Windscreen Frost Winter SS5411 FREE NEXT DAY✅",
+   "category_id": "179452",
+   "photos": [
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B07KKFHYSR/01.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B07KKFHYSR/02.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B07KKFHYSR/03.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B07KKFHYSR/04.jpg"
+   ],
+   "item_specifics": [
+    {
+     "name": "Brand",
+     "required": true,
+     "value": "Sakura",
+     "choose_from": null
+    },
+    {
+     "name": "Manufacturer Part Number",
+     "required": true,
+     "value": "SS5411",
+     "choose_from": null
+    },
+    {
+     "name": "Type",
+     "required": false,
+     "value": "Ice Scraper",
+     "choose_from": null
+    }
+   ],
+   "needs_choice": []
+  },
+  {
+   "draft": 12,
+   "custom_label": "WIN26-B09BFT66D9",
+   "title": "DANISH ENDURANCE Thermal Underwear Base Layer Set Winter FREE NEXT DAY✅",
+   "category_id": "261508",
+   "photos": [
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B09BFT66D9/01.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B09BFT66D9/02.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B09BFT66D9/03.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B09BFT66D9/04.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B09BFT66D9/05.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B09BFT66D9/06.jpg"
+   ],
+   "item_specifics": [
+    {
+     "name": "Type",
+     "required": true,
+     "value": "Base Layer Set",
+     "choose_from": null
+    },
+    {
+     "name": "Brand",
+     "required": true,
+     "value": "DANISH ENDURANCE",
+     "choose_from": null
+    },
+    {
+     "name": "Department",
+     "required": true,
+     "value": "Men",
+     "choose_from": null
+    },
+    {
+     "name": "Material",
+     "required": false,
+     "value": "80% merino wool, 20% polyamide",
+     "choose_from": null
+    }
+   ],
+   "needs_choice": [
+    {
+     "name": "Colour",
+     "options": "Beige, Black, Blue, Brown, Clear, Gold, Green, Grey, Ivory, Multicoloured, Orange, Pink, Purple, Red, Silver, White, Yellow"
+    },
+    {
+     "name": "Size",
+     "options": "2XS, XS, S, M, L, 2XL, 3XL, 4XL, 5XL, 6XL, 7XL, 8XL, 9XL, 10XL, 2-3 Years, 3-4 Years, 4-5 Years, 5-6 Years, 6-7 Years, 7-8 Years, 8-9 Years, 9-10 Years, 10-11 Years, 11-12 Years, 12-13 Years ..."
+    },
+    {
+     "name": "Style",
+     "options": "Boxer Brief, Boxer Shorts, Boyshort, Brief, Camisole, Cheeky, Chest Binder, High-Waisted, Hipster, Long Johns, One Piece, Shaping Top, Tank, Top"
+    }
+   ]
+  },
+  {
+   "draft": 13,
+   "custom_label": "WIN26-B0HFZR6DDT",
+   "title": "Bearwind Rechargeable Hand Warmers USB Reusable Pocket Electric FREE NEXT DAY✅",
+   "category_id": "66002",
+   "photos": [
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0HFZR6DDT/01.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0HFZR6DDT/02.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0HFZR6DDT/03.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0HFZR6DDT/04.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0HFZR6DDT/05.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0HFZR6DDT/06.jpg"
+   ],
+   "item_specifics": [
+    {
+     "name": "Type",
+     "required": true,
+     "value": "Hand Warmer",
+     "choose_from": null
+    },
+    {
+     "name": "Brand",
+     "required": false,
+     "value": "Bearwind",
+     "choose_from": null
+    },
+    {
+     "name": "Material",
+     "required": false,
+     "value": "Plastic, metal",
+     "choose_from": null
+    }
+   ],
+   "needs_choice": []
+  },
+  {
+   "draft": 14,
+   "custom_label": "WIN26-B07T7H5M9K",
+   "title": "TerraTherm Disposable Hand Warmers Air Activated Reusable Pocket FREE NEXT DAY✅",
+   "category_id": "66002",
+   "photos": [
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B07T7H5M9K/01.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B07T7H5M9K/02.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B07T7H5M9K/03.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B07T7H5M9K/04.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B07T7H5M9K/05.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B07T7H5M9K/06.jpg"
+   ],
+   "item_specifics": [
+    {
+     "name": "Type",
+     "required": true,
+     "value": "Disposable Hand Warmer",
+     "choose_from": null
+    },
+    {
+     "name": "Brand",
+     "required": false,
+     "value": "TerraTherm",
+     "choose_from": null
+    },
+    {
+     "name": "Material",
+     "required": false,
+     "value": "Iron powder, salt, charcoal, vermiculite",
+     "choose_from": null
+    }
+   ],
+   "needs_choice": []
+  },
+  {
+   "draft": 15,
+   "custom_label": "WIN26-B0DJPQMNN5",
+   "title": "Carmen Rechargeable Hot Water Bottle with Cover Fleece C85043GRY FREE NEXT DAY✅",
+   "category_id": "101406",
+   "photos": [
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0DJPQMNN5/01.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0DJPQMNN5/02.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0DJPQMNN5/03.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0DJPQMNN5/04.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0DJPQMNN5/05.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0DJPQMNN5/06.jpg"
+   ],
+   "item_specifics": [
+    {
+     "name": "Type",
+     "required": true,
+     "value": "Hot Water Bottle",
+     "choose_from": null
+    },
+    {
+     "name": "Brand",
+     "required": false,
+     "value": "Carmen",
+     "choose_from": null
+    },
+    {
+     "name": "Material",
+     "required": false,
+     "value": "Fleece cover; water-filled (sealed)",
+     "choose_from": null
+    },
+    {
+     "name": "Model",
+     "required": false,
+     "value": "C85043GRY",
+     "choose_from": null
+    }
+   ],
+   "needs_choice": []
+  },
+  {
+   "draft": 16,
+   "custom_label": "WIN26-B0BCQNN2LG",
+   "title": "LYVANAS Car Ice Scraper Windscreen Soft Grip Frost Winter FREE NEXT DAY✅",
+   "category_id": "179452",
+   "photos": [
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0BCQNN2LG/01.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0BCQNN2LG/02.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0BCQNN2LG/03.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0BCQNN2LG/04.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0BCQNN2LG/05.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0BCQNN2LG/06.jpg"
+   ],
+   "item_specifics": [
+    {
+     "name": "Brand",
+     "required": true,
+     "value": "LYVANAS",
+     "choose_from": null
+    },
+    {
+     "name": "Type",
+     "required": false,
+     "value": "Ice Scraper",
+     "choose_from": null
+    }
+   ],
+   "needs_choice": [
+    {
+     "name": "Manufacturer Part Number",
+     "options": null
+    }
+   ]
+  },
+  {
+   "draft": 17,
+   "custom_label": "WIN26-B08DQYVLZ4",
+   "title": "CL convallaria Mens Thermal Underwear Base Layer Set Fleece Lined FREE NEXT DAY✅",
+   "category_id": "261508",
+   "photos": [
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B08DQYVLZ4/01.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B08DQYVLZ4/02.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B08DQYVLZ4/03.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B08DQYVLZ4/04.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B08DQYVLZ4/05.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B08DQYVLZ4/06.jpg"
+   ],
+   "item_specifics": [
+    {
+     "name": "Type",
+     "required": true,
+     "value": "Base Layer Set",
+     "choose_from": null
+    },
+    {
+     "name": "Brand",
+     "required": true,
+     "value": "CL convallaria",
+     "choose_from": null
+    },
+    {
+     "name": "Department",
+     "required": true,
+     "value": "Men",
+     "choose_from": null
+    },
+    {
+     "name": "Material",
+     "required": false,
+     "value": "Polyester",
+     "choose_from": null
+    },
+    {
+     "name": "Model",
+     "required": false,
+     "value": "24SET",
+     "choose_from": null
+    }
+   ],
+   "needs_choice": [
+    {
+     "name": "Colour",
+     "options": "Beige, Black, Blue, Brown, Clear, Gold, Green, Grey, Ivory, Multicoloured, Orange, Pink, Purple, Red, Silver, White, Yellow"
+    },
+    {
+     "name": "Size",
+     "options": "2XS, XS, S, M, L, 2XL, 3XL, 4XL, 5XL, 6XL, 7XL, 8XL, 9XL, 10XL, 2-3 Years, 3-4 Years, 4-5 Years, 5-6 Years, 6-7 Years, 7-8 Years, 8-9 Years, 9-10 Years, 10-11 Years, 11-12 Years, 12-13 Years ..."
+    },
+    {
+     "name": "Style",
+     "options": "Boxer Brief, Boxer Shorts, Boyshort, Brief, Camisole, Cheeky, Chest Binder, High-Waisted, Hipster, Long Johns, One Piece, Shaping Top, Tank, Top"
+    }
+   ]
+  },
+  {
+   "draft": 18,
+   "custom_label": "WIN26-B0FKFW4JZY",
+   "title": "Bearwind Rechargeable Hand Warmers Reusable Pocket 3 Heat Levels FREE NEXT DAY✅",
+   "category_id": "66002",
+   "photos": [
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0FKFW4JZY/01.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0FKFW4JZY/02.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0FKFW4JZY/03.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0FKFW4JZY/04.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0FKFW4JZY/05.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0FKFW4JZY/06.jpg"
+   ],
+   "item_specifics": [
+    {
+     "name": "Type",
+     "required": true,
+     "value": "Hand Warmer",
+     "choose_from": null
+    },
+    {
+     "name": "Brand",
+     "required": false,
+     "value": "Bearwind",
+     "choose_from": null
+    },
+    {
+     "name": "Material",
+     "required": false,
+     "value": "ABS, metal",
+     "choose_from": null
+    },
+    {
+     "name": "Model",
+     "required": false,
+     "value": "S37",
+     "choose_from": null
+    }
+   ],
+   "needs_choice": []
+  },
+  {
+   "draft": 19,
+   "custom_label": "WIN26-B0F9YJKCM8",
+   "title": "PALINTH Electric Heater 1500W Timer Thermostat Portable PTC-1500A FREE NEXT DAY✅",
+   "category_id": "20613",
+   "photos": [
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0F9YJKCM8/01.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0F9YJKCM8/02.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0F9YJKCM8/03.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0F9YJKCM8/04.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0F9YJKCM8/05.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0F9YJKCM8/06.jpg"
+   ],
+   "item_specifics": [
+    {
+     "name": "Brand",
+     "required": true,
+     "value": "PALINTH",
+     "choose_from": null
+    },
+    {
+     "name": "Type",
+     "required": false,
+     "value": "Portable Heater",
+     "choose_from": null
+    },
+    {
+     "name": "Power",
+     "required": false,
+     "value": "1500 W",
+     "choose_from": null
+    },
+    {
+     "name": "Model",
+     "required": false,
+     "value": "PTC-1500A",
+     "choose_from": null
+    }
+   ],
+   "needs_choice": []
+  },
+  {
+   "draft": 20,
+   "custom_label": "WIN26-B0BCQ8VYCS",
+   "title": "LYVANAS Car Ice Scraper with Glove Windscreen Frost Winter EK3 FREE NEXT DAY✅",
+   "category_id": "179452",
+   "photos": [
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0BCQ8VYCS/01.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0BCQ8VYCS/02.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0BCQ8VYCS/03.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0BCQ8VYCS/04.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0BCQ8VYCS/05.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0BCQ8VYCS/06.jpg"
+   ],
+   "item_specifics": [
+    {
+     "name": "Brand",
+     "required": true,
+     "value": "LYVANAS",
+     "choose_from": null
+    },
+    {
+     "name": "Manufacturer Part Number",
+     "required": true,
+     "value": "EK3",
+     "choose_from": null
+    },
+    {
+     "name": "Type",
+     "required": false,
+     "value": "Ice Scraper",
+     "choose_from": null
+    }
+   ],
+   "needs_choice": []
+  },
+  {
+   "draft": 21,
+   "custom_label": "WIN26-B08BJ7YV7P",
+   "title": "trekki Oversized Wearable Hoodie Blanket Machine Washable Sherpa FREE NEXT DAY✅",
+   "category_id": "175750",
+   "photos": [
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B08BJ7YV7P/01.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B08BJ7YV7P/02.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B08BJ7YV7P/03.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B08BJ7YV7P/04.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B08BJ7YV7P/05.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B08BJ7YV7P/06.jpg"
+   ],
+   "item_specifics": [
+    {
+     "name": "Type",
+     "required": true,
+     "value": "Blanket",
+     "choose_from": null
+    },
+    {
+     "name": "Material",
+     "required": false,
+     "value": "Cotton (per spec field)",
+     "choose_from": null
+    },
+    {
+     "name": "Brand",
+     "required": false,
+     "value": "trekki",
+     "choose_from": null
+    }
+   ],
+   "needs_choice": [
+    {
+     "name": "Size",
+     "options": "Body, Boudoir, Crib, Double Extra Long, Emperor, Euro, Full Extra Long, Long Single, Large, Olympic Queen, Single, Small Single, Split King, Standard Square, Super King, Texas King, Three-Quarter, Toddler Bed, Travel, California King, Cot/Cotbed, Double, Full, King, Non-Standard ..."
+    }
+   ]
+  },
+  {
+   "draft": 22,
+   "custom_label": "WIN26-B0DBLX2HS7",
+   "title": "gaiatop Rechargeable Hand Warmers Reusable Pocket 3 Heat Levels FREE NEXT DAY✅",
+   "category_id": "66002",
+   "photos": [
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0DBLX2HS7/01.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0DBLX2HS7/02.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0DBLX2HS7/03.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0DBLX2HS7/04.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0DBLX2HS7/05.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0DBLX2HS7/06.jpg"
+   ],
+   "item_specifics": [
+    {
+     "name": "Type",
+     "required": true,
+     "value": "Hand Warmer",
+     "choose_from": null
+    },
+    {
+     "name": "Brand",
+     "required": false,
+     "value": "gaiatop",
+     "choose_from": null
+    },
+    {
+     "name": "Material",
+     "required": false,
+     "value": "ABS",
+     "choose_from": null
+    },
+    {
+     "name": "Model",
+     "required": false,
+     "value": "HW-07",
+     "choose_from": null
+    }
+   ],
+   "needs_choice": []
+  },
+  {
+   "draft": 23,
+   "custom_label": "WIN26-B0GZ3NM1ML",
+   "title": "TCANG Disposable Hand Warmers Air Activated Pocket Up to 10 Hours FREE NEXT DAY✅",
+   "category_id": "159183",
+   "photos": [
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0GZ3NM1ML/01.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0GZ3NM1ML/02.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0GZ3NM1ML/03.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0GZ3NM1ML/04.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0GZ3NM1ML/05.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0GZ3NM1ML/06.jpg"
+   ],
+   "item_specifics": [
+    {
+     "name": "Type",
+     "required": true,
+     "value": "Hand Warmer",
+     "choose_from": null
+    },
+    {
+     "name": "Brand",
+     "required": false,
+     "value": "TCANG",
+     "choose_from": null
+    }
+   ],
+   "needs_choice": []
+  },
+  {
+   "draft": 24,
+   "custom_label": "WIN26-B0CHFH3CP5",
+   "title": "Heat Hug Hot Water Bottle with Cover Faux Fur Winter FREE NEXT DAY✅",
+   "category_id": "101406",
+   "photos": [
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0CHFH3CP5/01.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0CHFH3CP5/02.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0CHFH3CP5/03.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0CHFH3CP5/04.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0CHFH3CP5/05.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0CHFH3CP5/06.jpg"
+   ],
+   "item_specifics": [
+    {
+     "name": "Type",
+     "required": true,
+     "value": "Hot Water Bottle",
+     "choose_from": null
+    },
+    {
+     "name": "Brand",
+     "required": false,
+     "value": "Heat Hug",
+     "choose_from": null
+    },
+    {
+     "name": "Material",
+     "required": false,
+     "value": "Natural rubber; faux fur and velvet cover",
+     "choose_from": null
+    }
+   ],
+   "needs_choice": []
+  },
+  {
+   "draft": 25,
+   "custom_label": "WIN26-B09H5MGVVP",
+   "title": "Shoppawhile Wearable Hoodie Blanket 150 x 130 cm Machine Washable FREE NEXT DAY✅",
+   "category_id": "175750",
+   "photos": [
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B09H5MGVVP/01.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B09H5MGVVP/02.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B09H5MGVVP/03.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B09H5MGVVP/04.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B09H5MGVVP/05.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B09H5MGVVP/06.jpg"
+   ],
+   "item_specifics": [
+    {
+     "name": "Type",
+     "required": true,
+     "value": "Blanket",
+     "choose_from": null
+    },
+    {
+     "name": "Material",
+     "required": false,
+     "value": "Polyester",
+     "choose_from": null
+    },
+    {
+     "name": "Brand",
+     "required": false,
+     "value": "Shoppawhile",
+     "choose_from": null
+    },
+    {
+     "name": "Model",
+     "required": false,
+     "value": "ab0235",
+     "choose_from": null
+    }
+   ],
+   "needs_choice": [
+    {
+     "name": "Size",
+     "options": "Body, Boudoir, Crib, Double Extra Long, Emperor, Euro, Full Extra Long, Long Single, Large, Olympic Queen, Single, Small Single, Split King, Standard Square, Super King, Texas King, Three-Quarter, Toddler Bed, Travel, California King, Cot/Cotbed, Double, Full, King, Non-Standard ..."
+    }
+   ]
+  },
+  {
+   "draft": 26,
+   "custom_label": "WIN26-B0HH8RYRJQ",
+   "title": "Fbee Rechargeable Hand Warmers USB Reusable Pocket 3 Heat Levels FREE NEXT DAY✅",
+   "category_id": "159183",
+   "photos": [
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0HH8RYRJQ/01.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0HH8RYRJQ/02.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0HH8RYRJQ/03.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0HH8RYRJQ/04.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0HH8RYRJQ/05.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0HH8RYRJQ/06.jpg"
+   ],
+   "item_specifics": [
+    {
+     "name": "Type",
+     "required": true,
+     "value": "Hand Warmer",
+     "choose_from": null
+    },
+    {
+     "name": "Brand",
+     "required": false,
+     "value": "Fbee",
+     "choose_from": null
+    }
+   ],
+   "needs_choice": []
+  },
+  {
+   "draft": 27,
+   "custom_label": "WIN26-B075JJLLD6",
+   "title": "Bramble Disposable Hand Warmers Air Activated Reusable Pocket FREE NEXT DAY✅",
+   "category_id": "66002",
+   "photos": [
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B075JJLLD6/01.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B075JJLLD6/02.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B075JJLLD6/03.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B075JJLLD6/04.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B075JJLLD6/05.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B075JJLLD6/06.jpg"
+   ],
+   "item_specifics": [
+    {
+     "name": "Type",
+     "required": true,
+     "value": "Disposable Hand Warmer",
+     "choose_from": null
+    },
+    {
+     "name": "Brand",
+     "required": false,
+     "value": "Bramble",
+     "choose_from": null
+    },
+    {
+     "name": "Model",
+     "required": false,
+     "value": "S0293",
+     "choose_from": null
+    }
+   ],
+   "needs_choice": []
+  },
+  {
+   "draft": 28,
+   "custom_label": "WIN26-B07KGGM2LD",
+   "title": "Simply Car Ice Scraper with Glove Windscreen Frost Winter ICE003 FREE NEXT DAY✅",
+   "category_id": "179452",
+   "photos": [
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B07KGGM2LD/01.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B07KGGM2LD/02.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B07KGGM2LD/03.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B07KGGM2LD/04.jpg"
+   ],
+   "item_specifics": [
+    {
+     "name": "Brand",
+     "required": true,
+     "value": "Simply",
+     "choose_from": null
+    },
+    {
+     "name": "Manufacturer Part Number",
+     "required": true,
+     "value": "ICE003",
+     "choose_from": null
+    },
+    {
+     "name": "Type",
+     "required": false,
+     "value": "Ice Scraper",
+     "choose_from": null
+    }
+   ],
+   "needs_choice": []
+  },
+  {
+   "draft": 29,
+   "custom_label": "WIN26-B08DP4Y4QZ",
+   "title": "romision Mens Thermal Underwear Base Layer Set Machine Washable FREE NEXT DAY✅",
+   "category_id": "261508",
+   "photos": [
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B08DP4Y4QZ/01.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B08DP4Y4QZ/02.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B08DP4Y4QZ/03.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B08DP4Y4QZ/04.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B08DP4Y4QZ/05.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B08DP4Y4QZ/06.jpg"
+   ],
+   "item_specifics": [
+    {
+     "name": "Type",
+     "required": true,
+     "value": "Base Layer Set",
+     "choose_from": null
+    },
+    {
+     "name": "Brand",
+     "required": true,
+     "value": "romision",
+     "choose_from": null
+    },
+    {
+     "name": "Department",
+     "required": true,
+     "value": "Men",
+     "choose_from": null
+    },
+    {
+     "name": "Material",
+     "required": false,
+     "value": "90% polyester, 10% spandex, 220 g/m² midweight",
+     "choose_from": null
+    }
+   ],
+   "needs_choice": [
+    {
+     "name": "Colour",
+     "options": "Beige, Black, Blue, Brown, Clear, Gold, Green, Grey, Ivory, Multicoloured, Orange, Pink, Purple, Red, Silver, White, Yellow"
+    },
+    {
+     "name": "Size",
+     "options": "2XS, XS, S, M, L, 2XL, 3XL, 4XL, 5XL, 6XL, 7XL, 8XL, 9XL, 10XL, 2-3 Years, 3-4 Years, 4-5 Years, 5-6 Years, 6-7 Years, 7-8 Years, 8-9 Years, 9-10 Years, 10-11 Years, 11-12 Years, 12-13 Years ..."
+    },
+    {
+     "name": "Style",
+     "options": "Boxer Brief, Boxer Shorts, Boyshort, Brief, Camisole, Cheeky, Chest Binder, High-Waisted, Hipster, Long Johns, One Piece, Shaping Top, Tank, Top"
+    }
+   ]
+  },
+  {
+   "draft": 30,
+   "custom_label": "WIN26-B01I4AQLGO",
+   "title": "Dreamcatcher Electric Heated Blanket 203 x 152 cm 3 Heat Settings FREE NEXT DAY✅",
+   "category_id": "20549",
+   "photos": [
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B01I4AQLGO/01.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B01I4AQLGO/02.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B01I4AQLGO/03.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B01I4AQLGO/04.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B01I4AQLGO/05.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B01I4AQLGO/06.jpg"
+   ],
+   "item_specifics": [
+    {
+     "name": "Brand",
+     "required": false,
+     "value": "Dreamcatcher",
+     "choose_from": null
+    },
+    {
+     "name": "Material",
+     "required": false,
+     "value": "Polyester",
+     "choose_from": null
+    }
+   ],
+   "needs_choice": [
+    {
+     "name": "Type",
+     "options": "Armchair Throw, Bed Throw, Chair Throw, Sofa Throw"
+    }
+   ]
+  },
+  {
+   "draft": 31,
+   "custom_label": "WIN26-B0FQ58P2TV",
+   "title": "TCANG Disposable Hand Warmers Air Activated Pocket Up to 15 Hours FREE NEXT DAY✅",
+   "category_id": "159183",
+   "photos": [
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0FQ58P2TV/01.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0FQ58P2TV/02.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0FQ58P2TV/03.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0FQ58P2TV/04.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0FQ58P2TV/05.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0FQ58P2TV/06.jpg"
+   ],
+   "item_specifics": [
+    {
+     "name": "Type",
+     "required": true,
+     "value": "Hand Warmer",
+     "choose_from": null
+    },
+    {
+     "name": "Brand",
+     "required": false,
+     "value": "TCANG",
+     "choose_from": null
+    }
+   ],
+   "needs_choice": []
+  },
+  {
+   "draft": 32,
+   "custom_label": "WIN26-B099PH6XNM",
+   "title": "Roadbox Mens Thermal Underwear Base Layer Set Machine Washable FREE NEXT DAY✅",
+   "category_id": "261508",
+   "photos": [
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B099PH6XNM/01.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B099PH6XNM/02.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B099PH6XNM/03.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B099PH6XNM/04.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B099PH6XNM/05.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B099PH6XNM/06.jpg"
+   ],
+   "item_specifics": [
+    {
+     "name": "Type",
+     "required": true,
+     "value": "Base Layer Set",
+     "choose_from": null
+    },
+    {
+     "name": "Brand",
+     "required": true,
+     "value": "Roadbox",
+     "choose_from": null
+    },
+    {
+     "name": "Department",
+     "required": true,
+     "value": "Men",
+     "choose_from": null
+    },
+    {
+     "name": "Material",
+     "required": false,
+     "value": "Polyester",
+     "choose_from": null
+    }
+   ],
+   "needs_choice": [
+    {
+     "name": "Colour",
+     "options": "Beige, Black, Blue, Brown, Clear, Gold, Green, Grey, Ivory, Multicoloured, Orange, Pink, Purple, Red, Silver, White, Yellow"
+    },
+    {
+     "name": "Size",
+     "options": "2XS, XS, S, M, L, 2XL, 3XL, 4XL, 5XL, 6XL, 7XL, 8XL, 9XL, 10XL, 2-3 Years, 3-4 Years, 4-5 Years, 5-6 Years, 6-7 Years, 7-8 Years, 8-9 Years, 9-10 Years, 10-11 Years, 11-12 Years, 12-13 Years ..."
+    },
+    {
+     "name": "Style",
+     "options": "Boxer Brief, Boxer Shorts, Boyshort, Brief, Camisole, Cheeky, Chest Binder, High-Waisted, Hipster, Long Johns, One Piece, Shaping Top, Tank, Top"
+    }
+   ]
+  },
+  {
+   "draft": 33,
+   "custom_label": "WIN26-B0H7YNBWT3",
+   "title": "Jay Franco Wearable Hoodie Blanket Machine Washable Adult Winter FREE NEXT DAY✅",
+   "category_id": "175750",
+   "photos": [
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0H7YNBWT3/01.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0H7YNBWT3/02.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0H7YNBWT3/03.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0H7YNBWT3/04.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0H7YNBWT3/05.jpg"
+   ],
+   "item_specifics": [
+    {
+     "name": "Type",
+     "required": true,
+     "value": "Blanket",
+     "choose_from": null
+    },
+    {
+     "name": "Size",
+     "required": true,
+     "value": "Children",
+     "choose_from": null
+    },
+    {
+     "name": "Material",
+     "required": false,
+     "value": "Polyester",
+     "choose_from": null
+    },
+    {
+     "name": "Brand",
+     "required": false,
+     "value": "Jay Franco",
+     "choose_from": null
+    }
+   ],
+   "needs_choice": []
+  },
+  {
+   "draft": 34,
+   "custom_label": "WIN26-B0DCBKH2Q2",
+   "title": "FANDLISS Rechargeable Hand Warmers USB Pocket Electric HW02 FREE NEXT DAY✅",
+   "category_id": "66002",
+   "photos": [
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0DCBKH2Q2/01.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0DCBKH2Q2/02.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0DCBKH2Q2/03.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0DCBKH2Q2/04.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0DCBKH2Q2/05.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0DCBKH2Q2/06.jpg"
+   ],
+   "item_specifics": [
+    {
+     "name": "Type",
+     "required": true,
+     "value": "Hand Warmer",
+     "choose_from": null
+    },
+    {
+     "name": "Brand",
+     "required": false,
+     "value": "FANDLISS",
+     "choose_from": null
+    },
+    {
+     "name": "Material",
+     "required": false,
+     "value": "ABS",
+     "choose_from": null
+    },
+    {
+     "name": "Model",
+     "required": false,
+     "value": "HW02",
+     "choose_from": null
+    }
+   ],
+   "needs_choice": []
+  },
+  {
+   "draft": 35,
+   "custom_label": "WIN26-B0DPB9LBNZ",
+   "title": "azark Disposable Hand Warmers Air Activated Pocket Up to 10 Hours FREE NEXT DAY✅",
+   "category_id": "66002",
+   "photos": [
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0DPB9LBNZ/01.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0DPB9LBNZ/02.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0DPB9LBNZ/03.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0DPB9LBNZ/04.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0DPB9LBNZ/05.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0DPB9LBNZ/06.jpg"
+   ],
+   "item_specifics": [
+    {
+     "name": "Type",
+     "required": true,
+     "value": "Disposable Hand Warmer",
+     "choose_from": null
+    },
+    {
+     "name": "Brand",
+     "required": false,
+     "value": "azark",
+     "choose_from": null
+    },
+    {
+     "name": "Material",
+     "required": false,
+     "value": "Activated carbon, iron, vermiculite",
+     "choose_from": null
+    }
+   ],
+   "needs_choice": []
+  },
+  {
+   "draft": 36,
+   "custom_label": "WIN26-B09W9DTMDL",
+   "title": "DREO Electric Heater 1500W Timer Oscillating Thermostat Portable FREE NEXT DAY✅",
+   "category_id": "20613",
+   "photos": [
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B09W9DTMDL/01.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B09W9DTMDL/02.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B09W9DTMDL/03.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B09W9DTMDL/04.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B09W9DTMDL/05.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B09W9DTMDL/06.jpg"
+   ],
+   "item_specifics": [
+    {
+     "name": "Brand",
+     "required": true,
+     "value": "DREO",
+     "choose_from": null
+    },
+    {
+     "name": "Type",
+     "required": false,
+     "value": "Portable Heater",
+     "choose_from": null
+    },
+    {
+     "name": "Power",
+     "required": false,
+     "value": "1500 W",
+     "choose_from": null
+    },
+    {
+     "name": "Model",
+     "required": false,
+     "value": "DR-HSH004",
+     "choose_from": null
+    }
+   ],
+   "needs_choice": []
+  },
+  {
+   "draft": 37,
+   "custom_label": "WIN26-B0FNRDTYRQ",
+   "title": "wirarpa Mens Thermal Underwear Base Layer Set Machine Washable FREE NEXT DAY✅",
+   "category_id": "261508",
+   "photos": [
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0FNRDTYRQ/01.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0FNRDTYRQ/02.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0FNRDTYRQ/03.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0FNRDTYRQ/04.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0FNRDTYRQ/05.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0FNRDTYRQ/06.jpg"
+   ],
+   "item_specifics": [
+    {
+     "name": "Type",
+     "required": true,
+     "value": "Base Layer Set",
+     "choose_from": null
+    },
+    {
+     "name": "Brand",
+     "required": true,
+     "value": "wirarpa",
+     "choose_from": null
+    },
+    {
+     "name": "Department",
+     "required": true,
+     "value": "Men",
+     "choose_from": null
+    },
+    {
+     "name": "Material",
+     "required": false,
+     "value": "92% polyester, 8% spandex",
+     "choose_from": null
+    }
+   ],
+   "needs_choice": [
+    {
+     "name": "Colour",
+     "options": "Beige, Black, Blue, Brown, Clear, Gold, Green, Grey, Ivory, Multicoloured, Orange, Pink, Purple, Red, Silver, White, Yellow"
+    },
+    {
+     "name": "Size",
+     "options": "2XS, XS, S, M, L, 2XL, 3XL, 4XL, 5XL, 6XL, 7XL, 8XL, 9XL, 10XL, 2-3 Years, 3-4 Years, 4-5 Years, 5-6 Years, 6-7 Years, 7-8 Years, 8-9 Years, 9-10 Years, 10-11 Years, 11-12 Years, 12-13 Years ..."
+    },
+    {
+     "name": "Style",
+     "options": "Boxer Brief, Boxer Shorts, Boyshort, Brief, Camisole, Cheeky, Chest Binder, High-Waisted, Hipster, Long Johns, One Piece, Shaping Top, Tank, Top"
+    }
+   ]
+  },
+  {
+   "draft": 38,
+   "custom_label": "WIN26-B0HCTDSHZZ",
+   "title": "gaiatop Rechargeable Hand Warmers Pocket 3 Heat Levels HW-03A FREE NEXT DAY✅",
+   "category_id": "159183",
+   "photos": [
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0HCTDSHZZ/01.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0HCTDSHZZ/02.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0HCTDSHZZ/03.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0HCTDSHZZ/04.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0HCTDSHZZ/05.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0HCTDSHZZ/06.jpg"
+   ],
+   "item_specifics": [
+    {
+     "name": "Type",
+     "required": true,
+     "value": "Hand Warmer",
+     "choose_from": null
+    },
+    {
+     "name": "Brand",
+     "required": false,
+     "value": "gaiatop",
+     "choose_from": null
+    },
+    {
+     "name": "Model",
+     "required": false,
+     "value": "HW-03A",
+     "choose_from": null
+    }
+   ],
+   "needs_choice": []
+  },
+  {
+   "draft": 39,
+   "custom_label": "WIN26-B0DBY2QFBG",
+   "title": "AllSett Health Disposable Hand Warmers Air Activated Pocket FREE NEXT DAY✅",
+   "category_id": "66002",
+   "photos": [
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0DBY2QFBG/01.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0DBY2QFBG/02.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0DBY2QFBG/03.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0DBY2QFBG/04.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0DBY2QFBG/05.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0DBY2QFBG/06.jpg"
+   ],
+   "item_specifics": [
+    {
+     "name": "Type",
+     "required": true,
+     "value": "Disposable Hand Warmer",
+     "choose_from": null
+    },
+    {
+     "name": "Brand",
+     "required": false,
+     "value": "AllSett Health",
+     "choose_from": null
+    },
+    {
+     "name": "Material",
+     "required": false,
+     "value": "Non-woven",
+     "choose_from": null
+    },
+    {
+     "name": "Model",
+     "required": false,
+     "value": "ASH0HW40",
+     "choose_from": null
+    }
+   ],
+   "needs_choice": []
+  },
+  {
+   "draft": 40,
+   "custom_label": "WIN26-B0FBRW761D",
+   "title": "DREO Electric Fan Heater 1500W Timer Remote Control Portable FREE NEXT DAY✅",
+   "category_id": "20613",
+   "photos": [
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0FBRW761D/01.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0FBRW761D/02.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0FBRW761D/03.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0FBRW761D/04.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0FBRW761D/05.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0FBRW761D/06.jpg"
+   ],
+   "item_specifics": [
+    {
+     "name": "Brand",
+     "required": true,
+     "value": "DREO",
+     "choose_from": null
+    },
+    {
+     "name": "Power",
+     "required": false,
+     "value": "1500 W",
+     "choose_from": null
+    }
+   ],
+   "needs_choice": []
+  },
+  {
+   "draft": 41,
+   "custom_label": "WIN26-B0FL28WXZT",
+   "title": "wirarpa Mens Thermal Underwear Base Layer Set Machine Washable FREE NEXT DAY✅",
+   "category_id": "261508",
+   "photos": [
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0FL28WXZT/01.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0FL28WXZT/02.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0FL28WXZT/03.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0FL28WXZT/04.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0FL28WXZT/05.jpg"
+   ],
+   "item_specifics": [
+    {
+     "name": "Type",
+     "required": true,
+     "value": "Base Layer Set",
+     "choose_from": null
+    },
+    {
+     "name": "Brand",
+     "required": true,
+     "value": "wirarpa",
+     "choose_from": null
+    },
+    {
+     "name": "Department",
+     "required": true,
+     "value": "Men",
+     "choose_from": null
+    },
+    {
+     "name": "Material",
+     "required": false,
+     "value": "95% cotton, 5% spandex",
+     "choose_from": null
+    }
+   ],
+   "needs_choice": [
+    {
+     "name": "Colour",
+     "options": "Beige, Black, Blue, Brown, Clear, Gold, Green, Grey, Ivory, Multicoloured, Orange, Pink, Purple, Red, Silver, White, Yellow"
+    },
+    {
+     "name": "Size",
+     "options": "2XS, XS, S, M, L, 2XL, 3XL, 4XL, 5XL, 6XL, 7XL, 8XL, 9XL, 10XL, 2-3 Years, 3-4 Years, 4-5 Years, 5-6 Years, 6-7 Years, 7-8 Years, 8-9 Years, 9-10 Years, 10-11 Years, 11-12 Years, 12-13 Years ..."
+    },
+    {
+     "name": "Style",
+     "options": "Boxer Brief, Boxer Shorts, Boyshort, Brief, Camisole, Cheeky, Chest Binder, High-Waisted, Hipster, Long Johns, One Piece, Shaping Top, Tank, Top"
+    }
+   ]
+  },
+  {
+   "draft": 42,
+   "custom_label": "WIN26-B0CG98CH4D",
+   "title": "Lepwings Rechargeable Hand Warmers USB Pocket 3 Heat Levels FREE NEXT DAY✅",
+   "category_id": "66002",
+   "photos": [
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0CG98CH4D/01.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0CG98CH4D/02.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0CG98CH4D/03.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0CG98CH4D/04.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0CG98CH4D/05.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0CG98CH4D/06.jpg"
+   ],
+   "item_specifics": [
+    {
+     "name": "Type",
+     "required": true,
+     "value": "Hand Warmer",
+     "choose_from": null
+    },
+    {
+     "name": "Brand",
+     "required": false,
+     "value": "Lepwings",
+     "choose_from": null
+    },
+    {
+     "name": "Material",
+     "required": false,
+     "value": "Aluminium",
+     "choose_from": null
+    },
+    {
+     "name": "Model",
+     "required": false,
+     "value": "AOY-702",
+     "choose_from": null
+    }
+   ],
+   "needs_choice": []
+  },
+  {
+   "draft": 43,
+   "custom_label": "WIN26-B08BCRYWHG",
+   "title": "Russell Hobbs Electric Oil Filled Radiator Heater 650W Thermostat FREE NEXT DAY✅",
+   "category_id": "20613",
+   "photos": [
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B08BCRYWHG/01.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B08BCRYWHG/02.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B08BCRYWHG/03.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B08BCRYWHG/04.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B08BCRYWHG/05.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B08BCRYWHG/06.jpg"
+   ],
+   "item_specifics": [
+    {
+     "name": "Brand",
+     "required": true,
+     "value": "Russell Hobbs",
+     "choose_from": null
+    },
+    {
+     "name": "Power",
+     "required": false,
+     "value": "650 W",
+     "choose_from": null
+    },
+    {
+     "name": "Model",
+     "required": false,
+     "value": "RHOFR3001",
+     "choose_from": null
+    }
+   ],
+   "needs_choice": []
+  },
+  {
+   "draft": 44,
+   "custom_label": "WIN26-B07N4MYLGZ",
+   "title": "Simply Car Ice Scraper Windscreen Soft Grip Wide Blade ICE002 FREE NEXT DAY✅",
+   "category_id": "179452",
+   "photos": [
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B07N4MYLGZ/01.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B07N4MYLGZ/02.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B07N4MYLGZ/03.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B07N4MYLGZ/04.jpg"
+   ],
+   "item_specifics": [
+    {
+     "name": "Brand",
+     "required": true,
+     "value": "Simply",
+     "choose_from": null
+    },
+    {
+     "name": "Manufacturer Part Number",
+     "required": true,
+     "value": "ICE002",
+     "choose_from": null
+    },
+    {
+     "name": "Type",
+     "required": false,
+     "value": "Ice Scraper",
+     "choose_from": null
+    }
+   ],
+   "needs_choice": []
+  },
+  {
+   "draft": 45,
+   "custom_label": "WIN26-B09XXDS2LH",
+   "title": "CL convallaria Thermal Underwear Base Layer Set Machine Washable FREE NEXT DAY✅",
+   "category_id": "261508",
+   "photos": [
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B09XXDS2LH/01.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B09XXDS2LH/02.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B09XXDS2LH/03.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B09XXDS2LH/04.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B09XXDS2LH/05.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B09XXDS2LH/06.jpg"
+   ],
+   "item_specifics": [
+    {
+     "name": "Type",
+     "required": true,
+     "value": "Base Layer Set",
+     "choose_from": null
+    },
+    {
+     "name": "Brand",
+     "required": true,
+     "value": "CL convallaria",
+     "choose_from": null
+    },
+    {
+     "name": "Department",
+     "required": true,
+     "value": "Men",
+     "choose_from": null
+    },
+    {
+     "name": "Material",
+     "required": false,
+     "value": "Polyester, 200 g/m² midweight fleece-lined",
+     "choose_from": null
+    }
+   ],
+   "needs_choice": [
+    {
+     "name": "Colour",
+     "options": "Beige, Black, Blue, Brown, Clear, Gold, Green, Grey, Ivory, Multicoloured, Orange, Pink, Purple, Red, Silver, White, Yellow"
+    },
+    {
+     "name": "Size",
+     "options": "2XS, XS, S, M, L, 2XL, 3XL, 4XL, 5XL, 6XL, 7XL, 8XL, 9XL, 10XL, 2-3 Years, 3-4 Years, 4-5 Years, 5-6 Years, 6-7 Years, 7-8 Years, 8-9 Years, 9-10 Years, 10-11 Years, 11-12 Years, 12-13 Years ..."
+    },
+    {
+     "name": "Style",
+     "options": "Boxer Brief, Boxer Shorts, Boyshort, Brief, Camisole, Cheeky, Chest Binder, High-Waisted, Hipster, Long Johns, One Piece, Shaping Top, Tank, Top"
+    }
+   ]
+  },
+  {
+   "draft": 46,
+   "custom_label": "WIN26-B0HF4NV4B9",
+   "title": "SWEETFULL Rechargeable Hand Warmers Brown USB Reusable Pocket FREE NEXT DAY✅",
+   "category_id": "159183",
+   "photos": [
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0HF4NV4B9/01.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0HF4NV4B9/02.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0HF4NV4B9/03.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0HF4NV4B9/04.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0HF4NV4B9/05.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0HF4NV4B9/06.jpg"
+   ],
+   "item_specifics": [
+    {
+     "name": "Type",
+     "required": true,
+     "value": "Hand Warmer",
+     "choose_from": null
+    },
+    {
+     "name": "Brand",
+     "required": false,
+     "value": "SWEETFULL",
+     "choose_from": null
+    },
+    {
+     "name": "Colour",
+     "required": false,
+     "value": "Brown",
+     "choose_from": null
+    }
+   ],
+   "needs_choice": []
+  },
+  {
+   "draft": 47,
+   "custom_label": "WIN26-B0D9W6QC8F",
+   "title": "Bramble Hand and Toe Warmers 40 Pack Pocket Up to 10 Hours S1092 FREE NEXT DAY✅",
+   "category_id": "159183",
+   "photos": [
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0D9W6QC8F/01.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0D9W6QC8F/02.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0D9W6QC8F/03.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0D9W6QC8F/04.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0D9W6QC8F/05.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0D9W6QC8F/06.jpg"
+   ],
+   "item_specifics": [
+    {
+     "name": "Brand",
+     "required": false,
+     "value": "Bramble",
+     "choose_from": null
+    },
+    {
+     "name": "Colour",
+     "required": false,
+     "value": "White",
+     "choose_from": null
+    }
+   ],
+   "needs_choice": [
+    {
+     "name": "Type",
+     "options": "Foot Warmer, Hand Warmer"
+    }
+   ]
+  },
+  {
+   "draft": 48,
+   "custom_label": "WIN26-B0D73CGNSV",
+   "title": "DREO Electric Heater 2000W Gold Timer Auto Off Oscillating Quiet FREE NEXT DAY✅",
+   "category_id": "20613",
+   "photos": [
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0D73CGNSV/01.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0D73CGNSV/02.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0D73CGNSV/03.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0D73CGNSV/04.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0D73CGNSV/05.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0D73CGNSV/06.jpg"
+   ],
+   "item_specifics": [
+    {
+     "name": "Brand",
+     "required": true,
+     "value": "DREO",
+     "choose_from": null
+    },
+    {
+     "name": "Colour",
+     "required": false,
+     "value": "Gold",
+     "choose_from": null
+    },
+    {
+     "name": "Number of Heat Settings",
+     "required": false,
+     "value": "3",
+     "choose_from": null
+    },
+    {
+     "name": "Power",
+     "required": false,
+     "value": "2000 W",
+     "choose_from": null
+    }
+   ],
+   "needs_choice": []
+  },
+  {
+   "draft": 49,
+   "custom_label": "WIN26-B0C73LPQRP",
+   "title": "Gentlewarm Oversized Wearable Hoodie Blanket Grey Washable Sherpa FREE NEXT DAY✅",
+   "category_id": "175750",
+   "photos": [
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0C73LPQRP/01.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0C73LPQRP/02.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0C73LPQRP/03.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0C73LPQRP/04.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0C73LPQRP/05.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0C73LPQRP/06.jpg"
+   ],
+   "item_specifics": [
+    {
+     "name": "Type",
+     "required": true,
+     "value": "Blanket",
+     "choose_from": null
+    },
+    {
+     "name": "Brand",
+     "required": false,
+     "value": "Gentlewarm",
+     "choose_from": null
+    },
+    {
+     "name": "Colour",
+     "required": false,
+     "value": "Grey",
+     "choose_from": null
+    }
+   ],
+   "needs_choice": [
+    {
+     "name": "Size",
+     "options": "Body, Boudoir, Crib, Double Extra Long, Emperor, Euro, Full Extra Long, Long Single, Large, Olympic Queen, Single, Small Single, Split King, Standard Square, Super King, Texas King, Three-Quarter, Toddler Bed, Travel, California King, Cot/Cotbed, Double, Full, King, Non-Standard ..."
+    }
+   ]
+  },
+  {
+   "draft": 50,
+   "custom_label": "WIN26-B07N4L2MD1",
+   "title": "Simply Car Ice Scraper Windscreen Frost Winter ICE001 FREE NEXT DAY✅",
+   "category_id": "179452",
+   "photos": [
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B07N4L2MD1/01.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B07N4L2MD1/02.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B07N4L2MD1/03.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B07N4L2MD1/04.jpg"
+   ],
+   "item_specifics": [
+    {
+     "name": "Brand",
+     "required": true,
+     "value": "Simply",
+     "choose_from": null
+    },
+    {
+     "name": "Manufacturer Part Number",
+     "required": true,
+     "value": "ICE001",
+     "choose_from": null
+    },
+    {
+     "name": "Type",
+     "required": false,
+     "value": "Ice Scraper",
+     "choose_from": null
+    }
+   ],
+   "needs_choice": []
+  },
+  {
+   "draft": 51,
+   "custom_label": "WIN26-B0D6XW27G2",
+   "title": "Gentlewarm Oversized Wearable Hoodie Blanket B Grey Flannel FREE NEXT DAY✅",
+   "category_id": "175750",
+   "photos": [
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0D6XW27G2/01.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0D6XW27G2/02.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0D6XW27G2/03.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0D6XW27G2/04.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0D6XW27G2/05.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0D6XW27G2/06.jpg"
+   ],
+   "item_specifics": [
+    {
+     "name": "Type",
+     "required": true,
+     "value": "Blanket",
+     "choose_from": null
+    },
+    {
+     "name": "Size",
+     "required": true,
+     "value": "One Size",
+     "choose_from": null
+    },
+    {
+     "name": "Brand",
+     "required": false,
+     "value": "Gentlewarm",
+     "choose_from": null
+    },
+    {
+     "name": "Colour",
+     "required": false,
+     "value": "B Grey",
+     "choose_from": null
+    }
+   ],
+   "needs_choice": []
+  },
+  {
+   "draft": 52,
+   "custom_label": "WIN26-B0H6M31PCC",
+   "title": "gaiatop Rechargeable Hand Warmers Brown Reusable Pocket HW-08A FREE NEXT DAY✅",
+   "category_id": "66002",
+   "photos": [
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0H6M31PCC/01.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0H6M31PCC/02.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0H6M31PCC/03.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0H6M31PCC/04.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0H6M31PCC/05.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0H6M31PCC/06.jpg"
+   ],
+   "item_specifics": [
+    {
+     "name": "Type",
+     "required": true,
+     "value": "Hand Warmer",
+     "choose_from": null
+    },
+    {
+     "name": "Brand",
+     "required": false,
+     "value": "gaiatop",
+     "choose_from": null
+    },
+    {
+     "name": "Colour",
+     "required": false,
+     "value": "Brown",
+     "choose_from": null
+    },
+    {
+     "name": "Material",
+     "required": false,
+     "value": "Acrylonitrile Butadiene Styrene, Aluminium",
+     "choose_from": null
+    },
+    {
+     "name": "Model",
+     "required": false,
+     "value": "HW-08A",
+     "choose_from": null
+    }
+   ],
+   "needs_choice": []
+  },
+  {
+   "draft": 53,
+   "custom_label": "WIN26-B0FX3GBT63",
+   "title": "AllSett Health Disposable Hand Warmers 50 Pairs Air Activated FREE NEXT DAY✅",
+   "category_id": "66002",
+   "photos": [
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0FX3GBT63/01.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0FX3GBT63/02.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0FX3GBT63/03.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0FX3GBT63/04.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0FX3GBT63/05.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0FX3GBT63/06.jpg"
+   ],
+   "item_specifics": [
+    {
+     "name": "Type",
+     "required": true,
+     "value": "Disposable Hand Warmer",
+     "choose_from": null
+    },
+    {
+     "name": "Brand",
+     "required": false,
+     "value": "AllSett Health",
+     "choose_from": null
+    },
+    {
+     "name": "Colour",
+     "required": false,
+     "value": "White/Opulent Garden",
+     "choose_from": null
+    },
+    {
+     "name": "Material",
+     "required": false,
+     "value": "Polyester",
+     "choose_from": null
+    },
+    {
+     "name": "Model",
+     "required": false,
+     "value": "ASH0HW50",
+     "choose_from": null
+    }
+   ],
+   "needs_choice": []
+  },
+  {
+   "draft": 54,
+   "custom_label": "WIN26-B0C99279SN",
+   "title": "YUTYTH Mens Thermal Underwear Base Layer Set Size L Long Sleeve FREE NEXT DAY✅",
+   "category_id": "261508",
+   "photos": [
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0C99279SN/01.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0C99279SN/02.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0C99279SN/03.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0C99279SN/04.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0C99279SN/05.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0C99279SN/06.jpg"
+   ],
+   "item_specifics": [
+    {
+     "name": "Type",
+     "required": true,
+     "value": "Base Layer Set",
+     "choose_from": null
+    },
+    {
+     "name": "Brand",
+     "required": true,
+     "value": "YUTYTH",
+     "choose_from": null
+    },
+    {
+     "name": "Colour",
+     "required": true,
+     "value": "Black-army Green",
+     "choose_from": null
+    },
+    {
+     "name": "Department",
+     "required": true,
+     "value": "Men",
+     "choose_from": null
+    },
+    {
+     "name": "Size",
+     "required": true,
+     "value": "L",
+     "choose_from": null
+    },
+    {
+     "name": "Material",
+     "required": false,
+     "value": "95% polyester 5% spandex",
+     "choose_from": null
+    },
+    {
+     "name": "Model",
+     "required": false,
+     "value": "GM-WU06-GN-L",
+     "choose_from": null
+    }
+   ],
+   "needs_choice": [
+    {
+     "name": "Style",
+     "options": "Boxer Brief, Boxer Shorts, Boyshort, Brief, Camisole, Cheeky, Chest Binder, High-Waisted, Hipster, Long Johns, One Piece, Shaping Top, Tank, Top"
+    }
+   ]
+  },
+  {
+   "draft": 55,
+   "custom_label": "WIN26-B0D4DTN2NY",
+   "title": "Pterygoid Oversized Wearable Hoodie Blanket Navy Blue Adult FREE NEXT DAY✅",
+   "category_id": "175750",
+   "photos": [
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0D4DTN2NY/01.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0D4DTN2NY/02.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0D4DTN2NY/03.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0D4DTN2NY/04.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0D4DTN2NY/05.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0D4DTN2NY/06.jpg"
+   ],
+   "item_specifics": [
+    {
+     "name": "Type",
+     "required": true,
+     "value": "Blanket",
+     "choose_from": null
+    },
+    {
+     "name": "Material",
+     "required": false,
+     "value": "Polyester",
+     "choose_from": null
+    },
+    {
+     "name": "Brand",
+     "required": false,
+     "value": "Pterygoid",
+     "choose_from": null
+    },
+    {
+     "name": "Colour",
+     "required": false,
+     "value": "Navy Blue",
+     "choose_from": null
+    },
+    {
+     "name": "Model",
+     "required": false,
+     "value": "ZZ-MTWY006PG-JC-ZQ-US",
+     "choose_from": null
+    }
+   ],
+   "needs_choice": [
+    {
+     "name": "Size",
+     "options": "Body, Boudoir, Crib, Double Extra Long, Emperor, Euro, Full Extra Long, Long Single, Large, Olympic Queen, Single, Small Single, Split King, Standard Square, Super King, Texas King, Three-Quarter, Toddler Bed, Travel, California King, Cot/Cotbed, Double, Full, King, Non-Standard ..."
+    }
+   ]
+  },
+  {
+   "draft": 56,
+   "custom_label": "WIN26-B0FR7C81T5",
+   "title": "COZOME Rechargeable Hand Warmers Black 5 Heat Levels Electric 823 FREE NEXT DAY✅",
+   "category_id": "159183",
+   "photos": [
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0FR7C81T5/01.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0FR7C81T5/02.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0FR7C81T5/03.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0FR7C81T5/04.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0FR7C81T5/05.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0FR7C81T5/06.jpg"
+   ],
+   "item_specifics": [
+    {
+     "name": "Type",
+     "required": true,
+     "value": "Hand Warmer",
+     "choose_from": null
+    },
+    {
+     "name": "Brand",
+     "required": false,
+     "value": "COZOME",
+     "choose_from": null
+    },
+    {
+     "name": "Colour",
+     "required": false,
+     "value": "Black",
+     "choose_from": null
+    },
+    {
+     "name": "Model",
+     "required": false,
+     "value": "823",
+     "choose_from": null
+    }
+   ],
+   "needs_choice": []
+  },
+  {
+   "draft": 57,
+   "custom_label": "WIN26-B0BCJD5CTS",
+   "title": "JOREAY Oversized Wearable Hoodie Blanket Dog Machine Washable FREE NEXT DAY✅",
+   "category_id": "175750",
+   "photos": [
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0BCJD5CTS/01.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0BCJD5CTS/02.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0BCJD5CTS/03.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0BCJD5CTS/04.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0BCJD5CTS/05.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0BCJD5CTS/06.jpg"
+   ],
+   "item_specifics": [
+    {
+     "name": "Type",
+     "required": true,
+     "value": "Blanket",
+     "choose_from": null
+    },
+    {
+     "name": "Size",
+     "required": true,
+     "value": "One Size",
+     "choose_from": null
+    },
+    {
+     "name": "Material",
+     "required": false,
+     "value": "Polyester",
+     "choose_from": null
+    },
+    {
+     "name": "Brand",
+     "required": false,
+     "value": "JOREAY",
+     "choose_from": null
+    },
+    {
+     "name": "Colour",
+     "required": false,
+     "value": "Dog",
+     "choose_from": null
+    },
+    {
+     "name": "Department",
+     "required": false,
+     "value": "Women",
+     "choose_from": null
+    }
+   ],
+   "needs_choice": []
+  },
+  {
+   "draft": 58,
+   "custom_label": "WIN26-B0FLYS3VCC",
+   "title": "AllSett Health Hand and Toe Warmers Winter ASH02VPW50 FREE NEXT DAY✅",
+   "category_id": "66002",
+   "photos": [
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0FLYS3VCC/01.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0FLYS3VCC/02.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0FLYS3VCC/03.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0FLYS3VCC/04.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0FLYS3VCC/05.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0FLYS3VCC/06.jpg"
+   ],
+   "item_specifics": [
+    {
+     "name": "Type",
+     "required": true,
+     "value": "Hand Warmer",
+     "choose_from": null
+    },
+    {
+     "name": "Brand",
+     "required": false,
+     "value": "AllSett Health",
+     "choose_from": null
+    },
+    {
+     "name": "Colour",
+     "required": false,
+     "value": "White",
+     "choose_from": null
+    },
+    {
+     "name": "Material",
+     "required": false,
+     "value": "Non-woven",
+     "choose_from": null
+    },
+    {
+     "name": "Model",
+     "required": false,
+     "value": "ASH02VPW50",
+     "choose_from": null
+    }
+   ],
+   "needs_choice": []
+  },
+  {
+   "draft": 59,
+   "custom_label": "WIN26-B0CCY9MVTN",
+   "title": "Pelonis Electric Fan Heater 2000W White Timer Oscillating Quiet FREE NEXT DAY✅",
+   "category_id": "20613",
+   "photos": [
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0CCY9MVTN/01.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0CCY9MVTN/02.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0CCY9MVTN/03.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0CCY9MVTN/04.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0CCY9MVTN/05.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0CCY9MVTN/06.jpg"
+   ],
+   "item_specifics": [
+    {
+     "name": "Brand",
+     "required": true,
+     "value": "Pelonis",
+     "choose_from": null
+    },
+    {
+     "name": "Type",
+     "required": false,
+     "value": "Portable Heater",
+     "choose_from": null
+    },
+    {
+     "name": "Colour",
+     "required": false,
+     "value": "White",
+     "choose_from": null
+    },
+    {
+     "name": "Power",
+     "required": false,
+     "value": "2000 W",
+     "choose_from": null
+    },
+    {
+     "name": "Model",
+     "required": false,
+     "value": "PTH22FRWBUK",
+     "choose_from": null
+    }
+   ],
+   "needs_choice": []
+  },
+  {
+   "draft": 60,
+   "custom_label": "WIN26-B0FGXTNV5J",
+   "title": "Seeksoon Electric Heated Throw Blanket 160 x 130 cm Grey Timer FREE NEXT DAY✅",
+   "category_id": "175750",
+   "photos": [
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0FGXTNV5J/01.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0FGXTNV5J/02.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0FGXTNV5J/03.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0FGXTNV5J/04.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0FGXTNV5J/05.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0FGXTNV5J/06.jpg"
+   ],
+   "item_specifics": [
+    {
+     "name": "Type",
+     "required": true,
+     "value": "Throw",
+     "choose_from": null
+    },
+    {
+     "name": "Size",
+     "required": true,
+     "value": "160*130CM",
+     "choose_from": null
+    },
+    {
+     "name": "Material",
+     "required": false,
+     "value": "Sherpa",
+     "choose_from": null
+    },
+    {
+     "name": "Brand",
+     "required": false,
+     "value": "Seeksoon",
+     "choose_from": null
+    },
+    {
+     "name": "Colour",
+     "required": false,
+     "value": "Grey",
+     "choose_from": null
+    },
+    {
+     "name": "Model",
+     "required": false,
+     "value": "OB11-001",
+     "choose_from": null
+    }
+   ],
+   "needs_choice": []
+  },
+  {
+   "draft": 61,
+   "custom_label": "WIN26-B0FJQWZTLJ",
+   "title": "gabless Rechargeable Hand Warmers Black USB Reusable Pocket MK368 FREE NEXT DAY✅",
+   "category_id": "66002",
+   "photos": [
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0FJQWZTLJ/01.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0FJQWZTLJ/02.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0FJQWZTLJ/03.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0FJQWZTLJ/04.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0FJQWZTLJ/05.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0FJQWZTLJ/06.jpg"
+   ],
+   "item_specifics": [
+    {
+     "name": "Type",
+     "required": true,
+     "value": "Hand Warmer",
+     "choose_from": null
+    },
+    {
+     "name": "Brand",
+     "required": false,
+     "value": "gabless",
+     "choose_from": null
+    },
+    {
+     "name": "Colour",
+     "required": false,
+     "value": "Black",
+     "choose_from": null
+    },
+    {
+     "name": "Material",
+     "required": false,
+     "value": "Acrylonitrile Butadiene Styrene",
+     "choose_from": null
+    },
+    {
+     "name": "Model",
+     "required": false,
+     "value": "MK368",
+     "choose_from": null
+    }
+   ],
+   "needs_choice": []
+  },
+  {
+   "draft": 62,
+   "custom_label": "WIN26-B0H7R9Q1M8",
+   "title": "Stathmon Mens Thermal Underwear Base Layer Set Size L Winter FREE NEXT DAY✅",
+   "category_id": "261508",
+   "photos": [
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0H7R9Q1M8/01.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0H7R9Q1M8/02.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0H7R9Q1M8/03.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0H7R9Q1M8/04.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0H7R9Q1M8/05.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0H7R9Q1M8/06.jpg"
+   ],
+   "item_specifics": [
+    {
+     "name": "Type",
+     "required": true,
+     "value": "Base Layer Set",
+     "choose_from": null
+    },
+    {
+     "name": "Brand",
+     "required": true,
+     "value": "Stathmon",
+     "choose_from": null
+    },
+    {
+     "name": "Colour",
+     "required": true,
+     "value": "Black and Black",
+     "choose_from": null
+    },
+    {
+     "name": "Department",
+     "required": true,
+     "value": "Men",
+     "choose_from": null
+    },
+    {
+     "name": "Size",
+     "required": true,
+     "value": "L",
+     "choose_from": null
+    }
+   ],
+   "needs_choice": [
+    {
+     "name": "Style",
+     "options": "Boxer Brief, Boxer Shorts, Boyshort, Brief, Camisole, Cheeky, Chest Binder, High-Waisted, Hipster, Long Johns, One Piece, Shaping Top, Tank, Top"
+    }
+   ]
+  },
+  {
+   "draft": 63,
+   "custom_label": "WIN26-B09RX1Q2QT",
+   "title": "THE HEAT COMPANY Disposable Hand Warmers Air Activated Pocket FREE NEXT DAY✅",
+   "category_id": "66002",
+   "photos": [
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B09RX1Q2QT/01.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B09RX1Q2QT/02.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B09RX1Q2QT/03.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B09RX1Q2QT/04.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B09RX1Q2QT/05.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B09RX1Q2QT/06.jpg"
+   ],
+   "item_specifics": [
+    {
+     "name": "Type",
+     "required": true,
+     "value": "Disposable Hand Warmer",
+     "choose_from": null
+    },
+    {
+     "name": "Brand",
+     "required": false,
+     "value": "THE HEAT COMPANY",
+     "choose_from": null
+    },
+    {
+     "name": "Material",
+     "required": false,
+     "value": "Natural ingredients",
+     "choose_from": null
+    }
+   ],
+   "needs_choice": []
+  },
+  {
+   "draft": 64,
+   "custom_label": "WIN26-B0FPMH2LLW",
+   "title": "BZGG Electric Heater 1000W Black Portable Quiet Winter Q22 FREE NEXT DAY✅",
+   "category_id": "20613",
+   "photos": [
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0FPMH2LLW/01.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0FPMH2LLW/02.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0FPMH2LLW/03.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0FPMH2LLW/04.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0FPMH2LLW/05.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0FPMH2LLW/06.jpg"
+   ],
+   "item_specifics": [
+    {
+     "name": "Brand",
+     "required": true,
+     "value": "BZGG",
+     "choose_from": null
+    },
+    {
+     "name": "Colour",
+     "required": false,
+     "value": "Black",
+     "choose_from": null
+    },
+    {
+     "name": "Number of Heat Settings",
+     "required": false,
+     "value": "2",
+     "choose_from": null
+    },
+    {
+     "name": "Power",
+     "required": false,
+     "value": "1000 W",
+     "choose_from": null
+    },
+    {
+     "name": "Model",
+     "required": false,
+     "value": "Q22",
+     "choose_from": null
+    }
+   ],
+   "needs_choice": []
+  },
+  {
+   "draft": 65,
+   "custom_label": "WIN26-B0CSFJP64K",
+   "title": "GOTCOZY Electric Heated Throw Blanket Rose Dust Machine Washable FREE NEXT DAY✅",
+   "category_id": "175750",
+   "photos": [
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0CSFJP64K/01.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0CSFJP64K/02.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0CSFJP64K/03.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0CSFJP64K/04.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0CSFJP64K/05.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0CSFJP64K/06.jpg"
+   ],
+   "item_specifics": [
+    {
+     "name": "Type",
+     "required": true,
+     "value": "Throw",
+     "choose_from": null
+    },
+    {
+     "name": "Size",
+     "required": true,
+     "value": "130×160",
+     "choose_from": null
+    },
+    {
+     "name": "Material",
+     "required": false,
+     "value": "Polyester",
+     "choose_from": null
+    },
+    {
+     "name": "Brand",
+     "required": false,
+     "value": "GOTCOZY",
+     "choose_from": null
+    },
+    {
+     "name": "Colour",
+     "required": false,
+     "value": "Rose Dust",
+     "choose_from": null
+    },
+    {
+     "name": "Model",
+     "required": false,
+     "value": "TW1-F-130160",
+     "choose_from": null
+    }
+   ],
+   "needs_choice": []
+  },
+  {
+   "draft": 66,
+   "custom_label": "WIN26-B0FK3N618Y",
+   "title": "Fitabok Rechargeable Hand Warmers Gold USB Reusable Pocket A403 FREE NEXT DAY✅",
+   "category_id": "159183",
+   "photos": [
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0FK3N618Y/01.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0FK3N618Y/02.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0FK3N618Y/03.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0FK3N618Y/04.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0FK3N618Y/05.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0FK3N618Y/06.jpg"
+   ],
+   "item_specifics": [
+    {
+     "name": "Type",
+     "required": true,
+     "value": "Hand Warmer",
+     "choose_from": null
+    },
+    {
+     "name": "Brand",
+     "required": false,
+     "value": "Fitabok",
+     "choose_from": null
+    },
+    {
+     "name": "Colour",
+     "required": false,
+     "value": "Gold",
+     "choose_from": null
+    },
+    {
+     "name": "Model",
+     "required": false,
+     "value": "A403",
+     "choose_from": null
+    }
+   ],
+   "needs_choice": []
+  },
+  {
+   "draft": 67,
+   "custom_label": "WIN26-B09LDBXDQ3",
+   "title": "Russell Hobbs Electric Fan Heater 700W Black Timer Thermostat FREE NEXT DAY✅",
+   "category_id": "20613",
+   "photos": [
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B09LDBXDQ3/01.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B09LDBXDQ3/02.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B09LDBXDQ3/03.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B09LDBXDQ3/04.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B09LDBXDQ3/05.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B09LDBXDQ3/06.jpg"
+   ],
+   "item_specifics": [
+    {
+     "name": "Brand",
+     "required": true,
+     "value": "Russell Hobbs",
+     "choose_from": null
+    },
+    {
+     "name": "Colour",
+     "required": false,
+     "value": "Black",
+     "choose_from": null
+    },
+    {
+     "name": "Number of Heat Settings",
+     "required": false,
+     "value": "2",
+     "choose_from": null
+    },
+    {
+     "name": "Power",
+     "required": false,
+     "value": "700 W",
+     "choose_from": null
+    },
+    {
+     "name": "Model",
+     "required": false,
+     "value": "RHPH7001",
+     "choose_from": null
+    }
+   ],
+   "needs_choice": []
+  },
+  {
+   "draft": 68,
+   "custom_label": "WIN26-B0BNW29JDG",
+   "title": "TIJAR Car Ice Scraper Windscreen Soft Grip Frost Remover TJ-H-001 FREE NEXT DAY✅",
+   "category_id": "179452",
+   "photos": [
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0BNW29JDG/01.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0BNW29JDG/02.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0BNW29JDG/03.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0BNW29JDG/04.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0BNW29JDG/05.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0BNW29JDG/06.jpg"
+   ],
+   "item_specifics": [
+    {
+     "name": "Brand",
+     "required": true,
+     "value": "TIJAR",
+     "choose_from": null
+    },
+    {
+     "name": "Manufacturer Part Number",
+     "required": true,
+     "value": "TJ-H-001",
+     "choose_from": null
+    },
+    {
+     "name": "Type",
+     "required": false,
+     "value": "Ice Scraper",
+     "choose_from": null
+    }
+   ],
+   "needs_choice": []
+  },
+  {
+   "draft": 69,
+   "custom_label": "WIN26-B0CGZWWKSS",
+   "title": "AMZSPORT Mens Thermal Underwear Base Layer Set Size M Long Sleeve FREE NEXT DAY✅",
+   "category_id": "261508",
+   "photos": [
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0CGZWWKSS/01.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0CGZWWKSS/02.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0CGZWWKSS/03.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0CGZWWKSS/04.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0CGZWWKSS/05.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0CGZWWKSS/06.jpg"
+   ],
+   "item_specifics": [
+    {
+     "name": "Type",
+     "required": true,
+     "value": "Base Layer Set",
+     "choose_from": null
+    },
+    {
+     "name": "Brand",
+     "required": true,
+     "value": "AMZSPORT",
+     "choose_from": null
+    },
+    {
+     "name": "Colour",
+     "required": true,
+     "value": "Black-118003-1",
+     "choose_from": null
+    },
+    {
+     "name": "Department",
+     "required": true,
+     "value": "Men",
+     "choose_from": null
+    },
+    {
+     "name": "Size",
+     "required": true,
+     "value": "M",
+     "choose_from": null
+    },
+    {
+     "name": "Model",
+     "required": false,
+     "value": "118001-1",
+     "choose_from": null
+    }
+   ],
+   "needs_choice": [
+    {
+     "name": "Style",
+     "options": "Boxer Brief, Boxer Shorts, Boyshort, Brief, Camisole, Cheeky, Chest Binder, High-Waisted, Hipster, Long Johns, One Piece, Shaping Top, Tank, Top"
+    }
+   ]
+  },
+  {
+   "draft": 70,
+   "custom_label": "WIN26-B0DZNQKW25",
+   "title": "PHILIPS Electric Heater 2000W Cx3120/01 Oscillating Quiet Winter FREE NEXT DAY✅",
+   "category_id": "20613",
+   "photos": [
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0DZNQKW25/01.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0DZNQKW25/02.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0DZNQKW25/03.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0DZNQKW25/04.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0DZNQKW25/05.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0DZNQKW25/06.jpg"
+   ],
+   "item_specifics": [
+    {
+     "name": "Brand",
+     "required": true,
+     "value": "Philips",
+     "choose_from": null
+    },
+    {
+     "name": "Colour",
+     "required": false,
+     "value": "Cx3120/01",
+     "choose_from": null
+    },
+    {
+     "name": "Power",
+     "required": false,
+     "value": "2000 W",
+     "choose_from": null
+    }
+   ],
+   "needs_choice": []
+  },
+  {
+   "draft": 71,
+   "custom_label": "WIN26-B0FNQMYSHY",
+   "title": "COTOP Rechargeable Hand Warmers Inky Reusable Pocket Electric FREE NEXT DAY✅",
+   "category_id": "159183",
+   "photos": [
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0FNQMYSHY/01.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0FNQMYSHY/02.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0FNQMYSHY/03.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0FNQMYSHY/04.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0FNQMYSHY/05.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0FNQMYSHY/06.jpg"
+   ],
+   "item_specifics": [
+    {
+     "name": "Type",
+     "required": true,
+     "value": "Hand Warmer",
+     "choose_from": null
+    },
+    {
+     "name": "Brand",
+     "required": false,
+     "value": "COTOP",
+     "choose_from": null
+    },
+    {
+     "name": "Colour",
+     "required": false,
+     "value": "Inky",
+     "choose_from": null
+    }
+   ],
+   "needs_choice": []
+  },
+  {
+   "draft": 72,
+   "custom_label": "WIN26-B09B91NRN5",
+   "title": "SIMIYA Mens Thermal Underwear Base Layer Set Size L Long Sleeve FREE NEXT DAY✅",
+   "category_id": "261508",
+   "photos": [
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B09B91NRN5/01.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B09B91NRN5/02.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B09B91NRN5/03.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B09B91NRN5/04.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B09B91NRN5/05.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B09B91NRN5/06.jpg"
+   ],
+   "item_specifics": [
+    {
+     "name": "Type",
+     "required": true,
+     "value": "Base Layer Set",
+     "choose_from": null
+    },
+    {
+     "name": "Brand",
+     "required": true,
+     "value": "SIMIYA",
+     "choose_from": null
+    },
+    {
+     "name": "Department",
+     "required": true,
+     "value": "Men",
+     "choose_from": null
+    },
+    {
+     "name": "Size",
+     "required": true,
+     "value": "L",
+     "choose_from": null
+    }
+   ],
+   "needs_choice": [
+    {
+     "name": "Colour",
+     "options": "Beige, Black, Blue, Brown, Clear, Gold, Green, Grey, Ivory, Multicoloured, Orange, Pink, Purple, Red, Silver, White, Yellow"
+    },
+    {
+     "name": "Style",
+     "options": "Boxer Brief, Boxer Shorts, Boyshort, Brief, Camisole, Cheeky, Chest Binder, High-Waisted, Hipster, Long Johns, One Piece, Shaping Top, Tank, Top"
+    }
+   ]
+  },
+  {
+   "draft": 73,
+   "custom_label": "WIN26-B0C5JPY11X",
+   "title": "The Big Softy Wearable Hoodie Blanket Football Adult Winter FREE NEXT DAY✅",
+   "category_id": "116377",
+   "photos": [
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0C5JPY11X/01.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0C5JPY11X/02.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0C5JPY11X/03.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0C5JPY11X/04.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0C5JPY11X/05.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0C5JPY11X/06.jpg"
+   ],
+   "item_specifics": [
+    {
+     "name": "Brand",
+     "required": false,
+     "value": "The Big Softy",
+     "choose_from": null
+    }
+   ],
+   "needs_choice": []
+  },
+  {
+   "draft": 74,
+   "custom_label": "WIN26-B0FM7SQGN7",
+   "title": "KQPZ Rechargeable Hand Warmers Black USB 4 Heat Levels A402 FREE NEXT DAY✅",
+   "category_id": "66002",
+   "photos": [
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0FM7SQGN7/01.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0FM7SQGN7/02.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0FM7SQGN7/03.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0FM7SQGN7/04.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0FM7SQGN7/05.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0FM7SQGN7/06.jpg"
+   ],
+   "item_specifics": [
+    {
+     "name": "Type",
+     "required": true,
+     "value": "Hand Warmer",
+     "choose_from": null
+    },
+    {
+     "name": "Brand",
+     "required": false,
+     "value": "KQPZ",
+     "choose_from": null
+    },
+    {
+     "name": "Colour",
+     "required": false,
+     "value": "Black",
+     "choose_from": null
+    },
+    {
+     "name": "Material",
+     "required": false,
+     "value": "Aluminium",
+     "choose_from": null
+    },
+    {
+     "name": "Model",
+     "required": false,
+     "value": "A402",
+     "choose_from": null
+    }
+   ],
+   "needs_choice": []
+  },
+  {
+   "draft": 75,
+   "custom_label": "WIN26-B0DFJ7ZCBL",
+   "title": "FERRIS Disposable Hand Warmers Air Activated Pocket Winter FREE NEXT DAY✅",
+   "category_id": "66002",
+   "photos": [
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0DFJ7ZCBL/01.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0DFJ7ZCBL/02.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0DFJ7ZCBL/03.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0DFJ7ZCBL/04.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0DFJ7ZCBL/05.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0DFJ7ZCBL/06.jpg"
+   ],
+   "item_specifics": [
+    {
+     "name": "Type",
+     "required": true,
+     "value": "Disposable Hand Warmer",
+     "choose_from": null
+    },
+    {
+     "name": "Brand",
+     "required": false,
+     "value": "FERRIS",
+     "choose_from": null
+    },
+    {
+     "name": "Colour",
+     "required": false,
+     "value": "White",
+     "choose_from": null
+    },
+    {
+     "name": "Material",
+     "required": false,
+     "value": "iron, water, activated carbon, vermiculite, cellulose, and salt",
+     "choose_from": null
+    }
+   ],
+   "needs_choice": []
+  },
+  {
+   "draft": 76,
+   "custom_label": "WIN26-B0FFYL1HQP",
+   "title": "DAHTEC Electric Fan Heater 2000W Yellow Thermostat Portable FREE NEXT DAY✅",
+   "category_id": "20613",
+   "photos": [
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0FFYL1HQP/01.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0FFYL1HQP/02.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0FFYL1HQP/03.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0FFYL1HQP/04.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0FFYL1HQP/05.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0FFYL1HQP/06.jpg"
+   ],
+   "item_specifics": [
+    {
+     "name": "Brand",
+     "required": true,
+     "value": "DAHTEC",
+     "choose_from": null
+    },
+    {
+     "name": "Colour",
+     "required": false,
+     "value": "Yellow",
+     "choose_from": null
+    },
+    {
+     "name": "Number of Heat Settings",
+     "required": false,
+     "value": "2",
+     "choose_from": null
+    },
+    {
+     "name": "Power",
+     "required": false,
+     "value": "2000 W",
+     "choose_from": null
+    },
+    {
+     "name": "Model",
+     "required": false,
+     "value": "BGP1506-02",
+     "choose_from": null
+    }
+   ],
+   "needs_choice": []
+  },
+  {
+   "draft": 77,
+   "custom_label": "WIN26-B0DCZ6H83Z",
+   "title": "VOSFEEL Rechargeable Hand Warmers Black Reusable Pocket HW04 FREE NEXT DAY✅",
+   "category_id": "159183",
+   "photos": [
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0DCZ6H83Z/01.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0DCZ6H83Z/02.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0DCZ6H83Z/03.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0DCZ6H83Z/04.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0DCZ6H83Z/05.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0DCZ6H83Z/06.jpg"
+   ],
+   "item_specifics": [
+    {
+     "name": "Type",
+     "required": true,
+     "value": "Hand Warmer",
+     "choose_from": null
+    },
+    {
+     "name": "Brand",
+     "required": false,
+     "value": "VOSFEEL",
+     "choose_from": null
+    },
+    {
+     "name": "Colour",
+     "required": false,
+     "value": "Black",
+     "choose_from": null
+    },
+    {
+     "name": "Model",
+     "required": false,
+     "value": "HW04",
+     "choose_from": null
+    }
+   ],
+   "needs_choice": []
+  },
+  {
+   "draft": 78,
+   "custom_label": "WIN26-B0DFQKWY2C",
+   "title": "Tek Automotive Car Ice Scraper Windscreen Squeegee Frost TK00009 FREE NEXT DAY✅",
+   "category_id": "179452",
+   "photos": [
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0DFQKWY2C/01.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0DFQKWY2C/02.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0DFQKWY2C/03.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0DFQKWY2C/04.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0DFQKWY2C/05.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0DFQKWY2C/06.jpg"
+   ],
+   "item_specifics": [
+    {
+     "name": "Brand",
+     "required": true,
+     "value": "Tek Automotive",
+     "choose_from": null
+    },
+    {
+     "name": "Manufacturer Part Number",
+     "required": true,
+     "value": "TK00009",
+     "choose_from": null
+    },
+    {
+     "name": "Type",
+     "required": false,
+     "value": "Ice Scraper",
+     "choose_from": null
+    }
+   ],
+   "needs_choice": []
+  },
+  {
+   "draft": 79,
+   "custom_label": "WIN26-B0CG5W4115",
+   "title": "VTHW Rechargeable Hand Warmers Black USB Reusable Pocket Electric FREE NEXT DAY✅",
+   "category_id": "159183",
+   "photos": [
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0CG5W4115/01.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0CG5W4115/02.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0CG5W4115/03.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0CG5W4115/04.jpg"
+   ],
+   "item_specifics": [
+    {
+     "name": "Type",
+     "required": true,
+     "value": "Hand Warmer",
+     "choose_from": null
+    },
+    {
+     "name": "Brand",
+     "required": false,
+     "value": "VTHW",
+     "choose_from": null
+    },
+    {
+     "name": "Colour",
+     "required": false,
+     "value": "Black",
+     "choose_from": null
+    }
+   ],
+   "needs_choice": []
+  },
+  {
+   "draft": 80,
+   "custom_label": "WIN26-B0FH4Q6VWD",
+   "title": "BeiHeng Car Ice Scraper Windscreen Wide Blade Frost Remover FREE NEXT DAY✅",
+   "category_id": "179452",
+   "photos": [
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0FH4Q6VWD/01.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0FH4Q6VWD/02.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0FH4Q6VWD/03.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0FH4Q6VWD/04.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0FH4Q6VWD/05.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0FH4Q6VWD/06.jpg"
+   ],
+   "item_specifics": [
+    {
+     "name": "Brand",
+     "required": true,
+     "value": "BeiHeng",
+     "choose_from": null
+    },
+    {
+     "name": "Manufacturer Part Number",
+     "required": true,
+     "value": "IS-001",
+     "choose_from": null
+    },
+    {
+     "name": "Type",
+     "required": false,
+     "value": "Ice Scraper",
+     "choose_from": null
+    }
+   ],
+   "needs_choice": []
+  },
+  {
+   "draft": 81,
+   "custom_label": "WIN26-B0CG3BNS3R",
+   "title": "VTHW Rechargeable Hand Warmers Black USB Reusable 3 Heat Levels FREE NEXT DAY✅",
+   "category_id": "159183",
+   "photos": [
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0CG3BNS3R/01.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0CG3BNS3R/02.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0CG3BNS3R/03.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0CG3BNS3R/04.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0CG3BNS3R/05.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0CG3BNS3R/06.jpg"
+   ],
+   "item_specifics": [
+    {
+     "name": "Type",
+     "required": true,
+     "value": "Hand Warmer",
+     "choose_from": null
+    },
+    {
+     "name": "Brand",
+     "required": false,
+     "value": "VTHW",
+     "choose_from": null
+    },
+    {
+     "name": "Colour",
+     "required": false,
+     "value": "Black",
+     "choose_from": null
+    },
+    {
+     "name": "Model",
+     "required": false,
+     "value": "TT-05",
+     "choose_from": null
+    }
+   ],
+   "needs_choice": []
+  },
+  {
+   "draft": 82,
+   "custom_label": "WIN26-B08L7R6V33",
+   "title": "Samply Hot Water Bottle 2L Blue with Cover Fleece Winter FREE NEXT DAY✅",
+   "category_id": "101406",
+   "photos": [
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B08L7R6V33/01.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B08L7R6V33/02.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B08L7R6V33/03.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B08L7R6V33/04.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B08L7R6V33/05.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B08L7R6V33/06.jpg"
+   ],
+   "item_specifics": [
+    {
+     "name": "Type",
+     "required": true,
+     "value": "Hot Water Bottle",
+     "choose_from": null
+    },
+    {
+     "name": "Brand",
+     "required": false,
+     "value": "Samply",
+     "choose_from": null
+    },
+    {
+     "name": "Material",
+     "required": false,
+     "value": "Polyester, Polyvinyl Chloride",
+     "choose_from": null
+    },
+    {
+     "name": "Colour",
+     "required": false,
+     "value": "Blue",
+     "choose_from": null
+    }
+   ],
+   "needs_choice": []
+  },
+  {
+   "draft": 83,
+   "custom_label": "WIN26-B0CD7PRLM6",
+   "title": "LYVANAS Car Ice Scraper Snow Brush Windscreen Frost LYEK-01 FREE NEXT DAY✅",
+   "category_id": "179452",
+   "photos": [
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0CD7PRLM6/01.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0CD7PRLM6/02.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0CD7PRLM6/03.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0CD7PRLM6/04.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0CD7PRLM6/05.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0CD7PRLM6/06.jpg"
+   ],
+   "item_specifics": [
+    {
+     "name": "Brand",
+     "required": true,
+     "value": "LYVANAS",
+     "choose_from": null
+    },
+    {
+     "name": "Manufacturer Part Number",
+     "required": true,
+     "value": "LYEK-01",
+     "choose_from": null
+    },
+    {
+     "name": "Type",
+     "required": false,
+     "value": "Ice Scraper",
+     "choose_from": null
+    }
+   ],
+   "needs_choice": []
+  },
+  {
+   "draft": 84,
+   "custom_label": "WIN26-B0C89TVHQL",
+   "title": "SIMIYA Mens Thermal Underwear Base Layer Set Size L Black-1 FREE NEXT DAY✅",
+   "category_id": "261508",
+   "photos": [
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0C89TVHQL/01.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0C89TVHQL/02.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0C89TVHQL/03.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0C89TVHQL/04.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0C89TVHQL/05.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0C89TVHQL/06.jpg"
+   ],
+   "item_specifics": [
+    {
+     "name": "Type",
+     "required": true,
+     "value": "Base Layer Set",
+     "choose_from": null
+    },
+    {
+     "name": "Brand",
+     "required": true,
+     "value": "SIMIYA",
+     "choose_from": null
+    },
+    {
+     "name": "Colour",
+     "required": true,
+     "value": "Black-1",
+     "choose_from": null
+    },
+    {
+     "name": "Department",
+     "required": true,
+     "value": "Men",
+     "choose_from": null
+    },
+    {
+     "name": "Size",
+     "required": true,
+     "value": "L",
+     "choose_from": null
+    },
+    {
+     "name": "Material",
+     "required": false,
+     "value": "Polyester, Elastane",
+     "choose_from": null
+    },
+    {
+     "name": "Model",
+     "required": false,
+     "value": "wu15-3",
+     "choose_from": null
+    }
+   ],
+   "needs_choice": [
+    {
+     "name": "Style",
+     "options": "Boxer Brief, Boxer Shorts, Boyshort, Brief, Camisole, Cheeky, Chest Binder, High-Waisted, Hipster, Long Johns, One Piece, Shaping Top, Tank, Top"
+    }
+   ]
+  },
+  {
+   "draft": 85,
+   "custom_label": "WIN26-B0HJ4MPKML",
+   "title": "RAINBEAN Electric Heated Throw Blanket Dark Grey Flannel Sherpa FREE NEXT DAY✅",
+   "category_id": "175750",
+   "photos": [
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0HJ4MPKML/01.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0HJ4MPKML/02.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0HJ4MPKML/03.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0HJ4MPKML/04.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0HJ4MPKML/05.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0HJ4MPKML/06.jpg"
+   ],
+   "item_specifics": [
+    {
+     "name": "Type",
+     "required": true,
+     "value": "Throw",
+     "choose_from": null
+    },
+    {
+     "name": "Material",
+     "required": false,
+     "value": "Fleece, Sherpa",
+     "choose_from": null
+    },
+    {
+     "name": "Brand",
+     "required": false,
+     "value": "RAINBEAN",
+     "choose_from": null
+    },
+    {
+     "name": "Colour",
+     "required": false,
+     "value": "Dark Grey",
+     "choose_from": null
+    },
+    {
+     "name": "Model",
+     "required": false,
+     "value": "HB-W180130E",
+     "choose_from": null
+    }
+   ],
+   "needs_choice": [
+    {
+     "name": "Size",
+     "options": "Body, Boudoir, Crib, Double Extra Long, Emperor, Euro, Full Extra Long, Long Single, Large, Olympic Queen, Single, Small Single, Split King, Standard Square, Super King, Texas King, Three-Quarter, Toddler Bed, Travel, California King, Cot/Cotbed, Double, Full, King, Non-Standard ..."
+    }
+   ]
+  },
+  {
+   "draft": 86,
+   "custom_label": "WIN26-B0BGN9JBBR",
+   "title": "Jsdoin Hot Water Bottle Grey Winter ADLQ80545 FREE NEXT DAY✅",
+   "category_id": "101406",
+   "photos": [
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0BGN9JBBR/01.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0BGN9JBBR/02.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0BGN9JBBR/03.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0BGN9JBBR/04.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0BGN9JBBR/05.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0BGN9JBBR/06.jpg"
+   ],
+   "item_specifics": [
+    {
+     "name": "Type",
+     "required": true,
+     "value": "Hot Water Bottle",
+     "choose_from": null
+    },
+    {
+     "name": "Brand",
+     "required": false,
+     "value": "Jsdoin",
+     "choose_from": null
+    },
+    {
+     "name": "Material",
+     "required": false,
+     "value": "Rubber",
+     "choose_from": null
+    },
+    {
+     "name": "Colour",
+     "required": false,
+     "value": "Grey",
+     "choose_from": null
+    }
+   ],
+   "needs_choice": []
+  },
+  {
+   "draft": 87,
+   "custom_label": "WIN26-B0D2NJVD23",
+   "title": "LNFINTDO Mens Thermal Underwear Base Layer Set Size XL Long Johns FREE NEXT DAY✅",
+   "category_id": "261508",
+   "photos": [
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0D2NJVD23/01.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0D2NJVD23/02.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0D2NJVD23/03.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0D2NJVD23/04.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0D2NJVD23/05.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0D2NJVD23/06.jpg"
+   ],
+   "item_specifics": [
+    {
+     "name": "Type",
+     "required": true,
+     "value": "Base Layer Set",
+     "choose_from": null
+    },
+    {
+     "name": "Brand",
+     "required": true,
+     "value": "LNFINTDO",
+     "choose_from": null
+    },
+    {
+     "name": "Colour",
+     "required": true,
+     "value": "Black Line(crew Neck)",
+     "choose_from": null
+    },
+    {
+     "name": "Department",
+     "required": true,
+     "value": "Men",
+     "choose_from": null
+    },
+    {
+     "name": "Size",
+     "required": true,
+     "value": "XL",
+     "choose_from": null
+    },
+    {
+     "name": "Material",
+     "required": false,
+     "value": "Polyester, Spandex",
+     "choose_from": null
+    }
+   ],
+   "needs_choice": [
+    {
+     "name": "Style",
+     "options": "Boxer Brief, Boxer Shorts, Boyshort, Brief, Camisole, Cheeky, Chest Binder, High-Waisted, Hipster, Long Johns, One Piece, Shaping Top, Tank, Top"
+    }
+   ]
+  },
+  {
+   "draft": 88,
+   "custom_label": "WIN26-B0CCY1NRT4",
+   "title": "TOPS Electric Heated Under Blanket 160 x 140 cm 3 Heat Settings FREE NEXT DAY✅",
+   "category_id": "175750",
+   "photos": [
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0CCY1NRT4/01.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0CCY1NRT4/02.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0CCY1NRT4/03.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0CCY1NRT4/04.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0CCY1NRT4/05.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0CCY1NRT4/06.jpg"
+   ],
+   "item_specifics": [
+    {
+     "name": "Type",
+     "required": true,
+     "value": "Blanket",
+     "choose_from": null
+    },
+    {
+     "name": "Size",
+     "required": true,
+     "value": "160*140CM",
+     "choose_from": null
+    },
+    {
+     "name": "Material",
+     "required": false,
+     "value": "Polyester",
+     "choose_from": null
+    },
+    {
+     "name": "Brand",
+     "required": false,
+     "value": "TOPS",
+     "choose_from": null
+    },
+    {
+     "name": "Colour",
+     "required": false,
+     "value": "White",
+     "choose_from": null
+    },
+    {
+     "name": "Model",
+     "required": false,
+     "value": "CH-42",
+     "choose_from": null
+    }
+   ],
+   "needs_choice": []
+  },
+  {
+   "draft": 89,
+   "custom_label": "WIN26-B0H6WDKLJN",
+   "title": "gaiatop Rechargeable Hand Warmers Pink USB Reusable Pocket HW-10 FREE NEXT DAY✅",
+   "category_id": "159183",
+   "photos": [
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0H6WDKLJN/01.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0H6WDKLJN/02.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0H6WDKLJN/03.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0H6WDKLJN/04.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0H6WDKLJN/05.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0H6WDKLJN/06.jpg"
+   ],
+   "item_specifics": [
+    {
+     "name": "Type",
+     "required": true,
+     "value": "Hand Warmer",
+     "choose_from": null
+    },
+    {
+     "name": "Brand",
+     "required": false,
+     "value": "gaiatop",
+     "choose_from": null
+    },
+    {
+     "name": "Colour",
+     "required": false,
+     "value": "Pink",
+     "choose_from": null
+    },
+    {
+     "name": "Model",
+     "required": false,
+     "value": "HW-10",
+     "choose_from": null
+    }
+   ],
+   "needs_choice": []
+  },
+  {
+   "draft": 90,
+   "custom_label": "WIN26-B0H5W7HXQ7",
+   "title": "Ateroll Electric Fan Heater 1500W Black-round Timer Portable FREE NEXT DAY✅",
+   "category_id": "20613",
+   "photos": [
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0H5W7HXQ7/01.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0H5W7HXQ7/02.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0H5W7HXQ7/03.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0H5W7HXQ7/04.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0H5W7HXQ7/05.jpg",
+    "https://laserpanda69.github.io/nextdayneeds-images/WIN26-B0H5W7HXQ7/06.jpg"
+   ],
+   "item_specifics": [
+    {
+     "name": "Brand",
+     "required": true,
+     "value": "Ateroll",
+     "choose_from": null
+    },
+    {
+     "name": "Colour",
+     "required": false,
+     "value": "Black-round",
+     "choose_from": null
+    },
+    {
+     "name": "Power",
+     "required": false,
+     "value": "1500 W",
+     "choose_from": null
+    }
+   ],
+   "needs_choice": []
+  }
+ ]
+}
